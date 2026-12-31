@@ -1,0 +1,9 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.csv -text
+*.pbix binary
+*.gz binary
+*.parquet binary
+*.xlsx binary
+*.pptx binary
+*.pdf binary

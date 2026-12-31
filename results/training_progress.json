@@ -1,0 +1,29 @@
+{
+  "source": 30000,
+  "valid": 30000,
+  "train_before": 23953,
+  "cap": 180.0,
+  "train": 23848,
+  "test": 6047,
+  "features": [
+    "store_city",
+    "category_name",
+    "pack",
+    "bottle_volume_ml",
+    "mo",
+    "weekday"
+  ],
+  "split_seed": 7,
+  "f1": "support-weighted",
+  "test_case_rate": 0.6586737225070283,
+  "constant": {
+    "rmse": 172.97007905670134,
+    "mae": 11.20020158817424,
+    "r2": -0.0005504810384795444
+  },
+  "linear_before": {
+    "rmse": 172.70694125767963,
+    "mae": 10.554424429004138,
+    "r2": 0.0024914599501668633
+  }
+}

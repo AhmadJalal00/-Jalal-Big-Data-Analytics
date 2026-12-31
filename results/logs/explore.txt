@@ -1,0 +1,657 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 13:17:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 13:17:03 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: a0:bf:78:18:80:44:1d:7a
+26/12/31 13:17:04 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+Spark 3.5.7 local-1798723024730 1798723021651 http://localhost:4041
+Count, columns 30000 ['invoice_id', 'ordered_on', 'store_no', 'store_city', 'county_fips_code', 'county_name', 'category_name', 'vendor_name', 'item_no', 'im_desc', 'pack', 'bottle_volume_ml', 'state_bottle_cost', 'state_bottle_retail', 'sales_bottles', 'sales_dollars', 'month', 'line_id', 'catalog_variants', 'cost_values', 'catalog_cost', 'retail_values', 'catalog_price', 'catalog_date', 'catalog_pack', 'pack_values', 'catalog_match', 'year', 'weekday', 'mo', 'unit_price', 'case_order', 'actual_cost', 'actual_margin', 'reference_cost', 'reference_margin', 'matched_sales', 'tags', 'row_id']
+root
+ |-- invoice_id: string (nullable = true)
+ |-- ordered_on: date (nullable = true)
+ |-- store_no: string (nullable = true)
+ |-- store_city: string (nullable = true)
+ |-- county_fips_code: string (nullable = true)
+ |-- county_name: string (nullable = true)
+ |-- category_name: string (nullable = true)
+ |-- vendor_name: string (nullable = true)
+ |-- item_no: string (nullable = true)
+ |-- im_desc: string (nullable = true)
+ |-- pack: integer (nullable = true)
+ |-- bottle_volume_ml: double (nullable = true)
+ |-- state_bottle_cost: double (nullable = true)
+ |-- state_bottle_retail: double (nullable = true)
+ |-- sales_bottles: integer (nullable = true)
+ |-- sales_dollars: double (nullable = true)
+ |-- month: string (nullable = true)
+ |-- line_id: string (nullable = true)
+ |-- catalog_variants: string (nullable = true)
+ |-- cost_values: string (nullable = true)
+ |-- catalog_cost: string (nullable = true)
+ |-- retail_values: string (nullable = true)
+ |-- catalog_price: string (nullable = true)
+ |-- catalog_date: string (nullable = true)
+ |-- catalog_pack: string (nullable = true)
+ |-- pack_values: string (nullable = true)
+ |-- catalog_match: integer (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- weekday: integer (nullable = true)
+ |-- mo: integer (nullable = true)
+ |-- unit_price: double (nullable = true)
+ |-- case_order: integer (nullable = true)
+ |-- actual_cost: string (nullable = true)
+ |-- actual_margin: string (nullable = true)
+ |-- reference_cost: double (nullable = true)
+ |-- reference_margin: double (nullable = true)
+ |-- matched_sales: string (nullable = true)
+ |-- tags: string (nullable = true)
+ |-- row_id: integer (nullable = true)
+
++-------------------+-------+
+|            line_id|bottles|
++-------------------+-------+
+|INV-33169400001-001|     24|
+|INV-33169600150-001|     12|
+|INV-33170200013-001|      6|
++-------------------+-------+
+
++-----+------------+
+|cases|        city|
++-----+------------+
+|    1|  DES MOINES|
+|    1|  DES MOINES|
+|    1|CEDAR RAPIDS|
++-----+------------+
+
+header, inferSchema False False
+root
+ |-- _c0: string (nullable = true)
+ |-- _c1: string (nullable = true)
+ |-- _c2: string (nullable = true)
+ |-- _c3: string (nullable = true)
+ |-- _c4: string (nullable = true)
+ |-- _c5: string (nullable = true)
+ |-- _c6: string (nullable = true)
+ |-- _c7: string (nullable = true)
+ |-- _c8: string (nullable = true)
+ |-- _c9: string (nullable = true)
+ |-- _c10: string (nullable = true)
+ |-- _c11: string (nullable = true)
+ |-- _c12: string (nullable = true)
+ |-- _c13: string (nullable = true)
+ |-- _c14: string (nullable = true)
+ |-- _c15: string (nullable = true)
+ |-- _c16: string (nullable = true)
+ |-- _c17: string (nullable = true)
+
++---------------+----------+--------+----------+----------------+-----------+-----------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+|_c0            |_c1       |_c2     |_c3       |_c4             |_c5        |_c6              |_c7                   |_c8    |_c9                          |_c10|_c11            |_c12             |_c13               |_c14         |_c15         |_c16   |_c17               |
++---------------+----------+--------+----------+----------------+-----------+-----------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+|invoice_id     |ordered_on|store_no|store_city|county_fips_code|county_name|category_name    |vendor_name           |item_no|im_desc                      |pack|bottle_volume_ml|state_bottle_cost|state_bottle_retail|sales_bottles|sales_dollars|month  |line_id            |
+|INV-33169400001|2021-01-04|2528    |DES MOINES|19153           |POLK       |IMPORTED BRANDIES|REMY COINTREAU USA INC|49084  |REMY MARTIN 1738 ACCORD ROYAL|12  |375             |NULL             |NULL               |24           |497.52       |2021-01|INV-33169400001-001|
++---------------+----------+--------+----------+----------------+-----------+-----------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+only showing top 2 rows
+
+header, inferSchema True False
+root
+ |-- invoice_id: string (nullable = true)
+ |-- ordered_on: string (nullable = true)
+ |-- store_no: string (nullable = true)
+ |-- store_city: string (nullable = true)
+ |-- county_fips_code: string (nullable = true)
+ |-- county_name: string (nullable = true)
+ |-- category_name: string (nullable = true)
+ |-- vendor_name: string (nullable = true)
+ |-- item_no: string (nullable = true)
+ |-- im_desc: string (nullable = true)
+ |-- pack: string (nullable = true)
+ |-- bottle_volume_ml: string (nullable = true)
+ |-- state_bottle_cost: string (nullable = true)
+ |-- state_bottle_retail: string (nullable = true)
+ |-- sales_bottles: string (nullable = true)
+ |-- sales_dollars: string (nullable = true)
+ |-- month: string (nullable = true)
+ |-- line_id: string (nullable = true)
+
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+|invoice_id     |ordered_on|store_no|store_city|county_fips_code|county_name|category_name     |vendor_name           |item_no|im_desc                      |pack|bottle_volume_ml|state_bottle_cost|state_bottle_retail|sales_bottles|sales_dollars|month  |line_id            |
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+|INV-33169400001|2021-01-04|2528    |DES MOINES|19153           |POLK       |IMPORTED BRANDIES |REMY COINTREAU USA INC|49084  |REMY MARTIN 1738 ACCORD ROYAL|12  |375             |NULL             |NULL               |24           |497.52       |2021-01|INV-33169400001-001|
+|INV-33169600150|2021-01-04|2528    |DES MOINES|19153           |POLK       |100% AGAVE TEQUILA|JIM BEAM BRANDS       |88540  |HORNITOS LIME SHOT           |12  |750             |NULL             |NULL               |12           |243.0        |2021-01|INV-33169600150-001|
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------+-------------------+
+only showing top 2 rows
+
+header, inferSchema True True
+root
+ |-- invoice_id: string (nullable = true)
+ |-- ordered_on: date (nullable = true)
+ |-- store_no: integer (nullable = true)
+ |-- store_city: string (nullable = true)
+ |-- county_fips_code: integer (nullable = true)
+ |-- county_name: string (nullable = true)
+ |-- category_name: string (nullable = true)
+ |-- vendor_name: string (nullable = true)
+ |-- item_no: integer (nullable = true)
+ |-- im_desc: string (nullable = true)
+ |-- pack: integer (nullable = true)
+ |-- bottle_volume_ml: integer (nullable = true)
+ |-- state_bottle_cost: double (nullable = true)
+ |-- state_bottle_retail: double (nullable = true)
+ |-- sales_bottles: integer (nullable = true)
+ |-- sales_dollars: double (nullable = true)
+ |-- month: timestamp (nullable = true)
+ |-- line_id: string (nullable = true)
+
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------------------+-------------------+
+|invoice_id     |ordered_on|store_no|store_city|county_fips_code|county_name|category_name     |vendor_name           |item_no|im_desc                      |pack|bottle_volume_ml|state_bottle_cost|state_bottle_retail|sales_bottles|sales_dollars|month              |line_id            |
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------------------+-------------------+
+|INV-33169400001|2021-01-04|2528    |DES MOINES|19153           |POLK       |IMPORTED BRANDIES |REMY COINTREAU USA INC|49084  |REMY MARTIN 1738 ACCORD ROYAL|12  |375             |NULL             |NULL               |24           |497.52       |2021-01-01 00:00:00|INV-33169400001-001|
+|INV-33169600150|2021-01-04|2528    |DES MOINES|19153           |POLK       |100% AGAVE TEQUILA|JIM BEAM BRANDS       |88540  |HORNITOS LIME SHOT           |12  |750             |NULL             |NULL               |12           |243.0        |2021-01-01 00:00:00|INV-33169600150-001|
++---------------+----------+--------+----------+----------------+-----------+------------------+----------------------+-------+-----------------------------+----+----------------+-----------------+-------------------+-------------+-------------+-------------------+-------------------+
+only showing top 2 rows
+
++-------------------+---------------+----+-------------+-------------+--------------------+----------+-----------------+----+
+|            line_id|     store_city|pack|sales_bottles|sales_dollars|       category_name|ordered_on|state_bottle_cost|year|
++-------------------+---------------+----+-------------+-------------+--------------------+----------+-----------------+----+
+|INV-33169400001-001|     DES MOINES|  12|           24|       497.52|   IMPORTED BRANDIES|2021-01-04|             NULL|2021|
+|INV-33169600150-001|     DES MOINES|  12|           12|        243.0|  100% AGAVE TEQUILA|2021-01-04|             NULL|2021|
+|INV-33170200013-001|   CEDAR RAPIDS|   6|            6|       255.06|TEMPORARY & SPECI...|2021-01-04|             NULL|2021|
+|INV-33170300007-001|   CEDAR RAPIDS|  44|            3|        21.24|   CANADIAN WHISKIES|2021-01-04|             NULL|2021|
+|INV-33170300106-001|   CEDAR RAPIDS|  12|            3|        51.72|IMPORTED CORDIALS...|2021-01-04|             NULL|2021|
+|INV-33170400221-001|   CEDAR RAPIDS|  12|            3|         18.0|   AMERICAN BRANDIES|2021-01-04|             NULL|2021|
+|INV-33170400284-001|   CEDAR RAPIDS|  12|           12|         90.0|   IMPORTED SCHNAPPS|2021-01-04|             NULL|2021|
+|INV-33171200023-001|   CEDAR RAPIDS|  12|           12|       148.56|     AMERICAN VODKAS|2021-01-04|             NULL|2021|
+|INV-33174600048-001|WEST DES MOINES|  12|           12|        108.0|       COCKTAILS/RTD|2021-01-04|             NULL|2021|
+|INV-33174600143-001|WEST DES MOINES|  12|           12|        234.0|IMPORTED CORDIALS...|2021-01-04|             NULL|2021|
+|INV-33175100028-001|WEST DES MOINES|   8|            1|        12.57|AMERICAN DISTILLE...|2021-01-04|             NULL|2021|
+|INV-33175100038-001|WEST DES MOINES|  12|            1|          8.1|STRAIGHT BOURBON ...|2021-01-04|             NULL|2021|
+|INV-33175700010-001|WEST DES MOINES|   6|            6|         67.5|           WHITE RUM|2021-01-04|             NULL|2021|
+|INV-33177900019-001|      JEFFERSON|  12|           12|         72.0|   AMERICAN SCHNAPPS|2021-01-04|             NULL|2021|
+|INV-33178300055-001|        CARROLL|   6|           12|        180.0|AMERICAN DISTILLE...|2021-01-04|             NULL|2021|
+|INV-33179700014-001|     STORM LAKE|   6|            2|         57.0|     SCOTCH WHISKIES|2021-01-04|             NULL|2021|
+|INV-33179700080-001|     STORM LAKE|  12|           24|       456.24|     AMERICAN VODKAS|2021-01-04|             NULL|2021|
+|INV-33179700164-001|     STORM LAKE|  12|            2|         18.0|AMERICAN CORDIALS...|2021-01-04|             NULL|2021|
+|INV-33181800046-001|      DAVENPORT|   6|           18|       398.34|     AMERICAN VODKAS|2021-01-04|             NULL|2021|
+|INV-33184300062-001|     IOWA FALLS|   6|            6|        71.46|AMERICAN CORDIALS...|2021-01-04|             NULL|2021|
++-------------------+---------------+----+-------------+-------------+--------------------+----------+-----------------+----+
+only showing top 20 rows
+
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|line_id            |store_city|pack|sales_bottles|sales_dollars|category_name     |ordered_on|state_bottle_cost|year|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|INV-33169400001-001|DES MOINES|12  |24           |497.52       |IMPORTED BRANDIES |2021-01-04|NULL             |2021|
+|INV-33169600150-001|DES MOINES|12  |12           |243.0        |100% AGAVE TEQUILA|2021-01-04|NULL             |2021|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+only showing top 2 rows
+
+-RECORD 0--------------------------------
+ line_id           | INV-33169400001-001 
+ store_city        | DES MOINES          
+ pack              | 12                  
+ sales_bottles     | 24                  
+ sales_dollars     | 497.52              
+ category_name     | IMPORTED BRANDIES   
+ ordered_on        | 2021-01-04          
+ state_bottle_cost | NULL                
+ year              | 2021                
+only showing top 1 row
+
+[Row(line_id='INV-33169400001-001', store_city='DES MOINES', pack=12, sales_bottles=24, sales_dollars=497.52, category_name='IMPORTED BRANDIES', ordered_on=datetime.date(2021, 1, 4), state_bottle_cost=None, year=2021), Row(line_id='INV-33169600150-001', store_city='DES MOINES', pack=12, sales_bottles=12, sales_dollars=243.0, category_name='100% AGAVE TEQUILA', ordered_on=datetime.date(2021, 1, 4), state_bottle_cost=None, year=2021)] [Row(line_id='INV-903279-001', store_city='IOWA CITY', pack=6, sales_bottles=6, sales_dollars=94.0, category_name='STRAIGHT BOURBON WHISKIES', ordered_on=datetime.date(2025, 12, 31), state_bottle_cost=10.0, year=2025), Row(line_id='INV-903293-001', store_city='PELLA', pack=6, sales_bottles=12, sales_dollars=315.0, category_name='FLAVORED GIN', ordered_on=datetime.date(2025, 12, 31), state_bottle_cost=17.0, year=2025)]
++-------+-----------------+------------------+
+|summary|    sales_bottles|     sales_dollars|
++-------+-----------------+------------------+
+|  count|            30000|             30000|
+|   mean|          12.2601|202.58878333333067|
+| stddev|88.51095066489182|1617.1417575736816|
+|    min|                1|              1.34|
+|    max|            13200|          250932.0|
++-------+-----------------+------------------+
+
++------------+
+|  store_city|
++------------+
+|       ALBIA|
+|      ALGONA|
+|     ALTOONA|
+|        AMES|
+|      ANKENY|
+|    ATLANTIC|
+|     BEDFORD|
+|  BETTENDORF|
+|       BOONE|
+|  BURLINGTON|
+|     CARROLL|
+| CEDAR FALLS|
+|CEDAR RAPIDS|
+| CENTERVILLE|
+|    CHARITON|
+|CHARLES CITY|
+|    CHEROKEE|
+|    CLARINDA|
+|     CLINTON|
+|       CLIVE|
++------------+
+only showing top 20 rows
+
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+------+-------------------+-----+
+|            line_id|  store_city|pack|sales_bottles|sales_dollars|       category_name|ordered_on|state_bottle_cost|year|source|              cases|large|
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+------+-------------------+-----+
+|INV-33169400001-001|  DES MOINES|  12|           24|       497.52|   IMPORTED BRANDIES|2021-01-04|             NULL|2021|  Iowa|                2.0| true|
+|INV-33169600150-001|  DES MOINES|  12|           12|        243.0|  100% AGAVE TEQUILA|2021-01-04|             NULL|2021|  Iowa|                1.0| true|
+|INV-33170200013-001|CEDAR RAPIDS|   6|            6|       255.06|TEMPORARY & SPECI...|2021-01-04|             NULL|2021|  Iowa|                1.0| true|
+|INV-33170300007-001|CEDAR RAPIDS|  44|            3|        21.24|   CANADIAN WHISKIES|2021-01-04|             NULL|2021|  Iowa|0.06818181818181818|false|
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+------+-------------------+-----+
+only showing top 4 rows
+
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+-------------------+-----+
+|            line_id|  store_city|pack|sales_bottles|sales_dollars|       category_name|ordered_on|state_bottle_cost|year|              cases|large|
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+-------------------+-----+
+|INV-33169400001-001|  DES MOINES|  12|           24|       497.52|   IMPORTED BRANDIES|2021-01-04|             NULL|2021|                2.0| true|
+|INV-33169600150-001|  DES MOINES|  12|           12|        243.0|  100% AGAVE TEQUILA|2021-01-04|             NULL|2021|                1.0|false|
+|INV-33170200013-001|CEDAR RAPIDS|   6|            6|       255.06|TEMPORARY & SPECI...|2021-01-04|             NULL|2021|                1.0|false|
+|INV-33170300007-001|CEDAR RAPIDS|  44|            3|        21.24|   CANADIAN WHISKIES|2021-01-04|             NULL|2021|0.06818181818181818|false|
++-------------------+------------+----+-------------+-------------+--------------------+----------+-----------------+----+-------------------+-----+
+only showing top 4 rows
+
+{'greater': 'sales_bottles>12', 'equal': 'pack=12', 'unequal': 'pack<>12', 'like': "store_city LIKE 'D%'", 'not_like': "store_city NOT LIKE 'D%'", 'isin': "store_city IN ('AMES','IOWA CITY')", 'between': 'sales_bottles BETWEEN 6 AND 12', 'missing': 'state_bottle_cost IS NULL', 'known': 'state_bottle_cost IS NOT NULL', 'both': 'pack=12 AND sales_bottles>=12', 'either': 'pack=6 OR sales_bottles>=24'}
++-------+-----+-------+----+--------+----+-------+-------+-----+----+------+
+|greater|equal|unequal|like|not_like|isin|between|missing|known|both|either|
++-------+-----+-------+----+--------+----+-------+-------+-----+----+------+
+|3008   |15049|14951  |5216|24784   |1706|17376  |27000  |3000 |8947|13369 |
++-------+-----+-------+----+--------+----+-------+-------+-----+----+------+
+
++---------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+|store_city     |n   |units|revenue           |avg(sales_bottles)|max(sales_bottles)|min(sales_bottles)|count(DISTINCT item_no)|
++---------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+|DES MOINES     |2322|66612|1143419.7500000005|28.68733850129199 |13200             |1                 |1137                   |
+|IOWA CITY      |1125|27954|406352.3100000001 |24.848            |4800              |1                 |686                    |
+|CEDAR RAPIDS   |2775|26819|401819.6200000001 |9.664504504504505 |576               |1                 |1264                   |
+|DAVENPORT      |1589|18584|306769.07000000007|11.695405915670232|300               |1                 |941                    |
+|WEST DES MOINES|1315|17776|277276.41         |13.51787072243346 |1080              |1                 |791                    |
+|DUBUQUE        |953 |10374|173350.26         |10.885624344176286|360               |1                 |543                    |
+|ANKENY         |815 |9413 |171457.88         |11.549693251533743|420               |1                 |585                    |
+|SIOUX CITY     |821 |9146 |167431.99000000002|11.140073081607795|600               |1                 |557                    |
++---------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+only showing top 8 rows
+
++-------------------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+|category_name            |n   |units|revenue           |avg(sales_bottles)|max(sales_bottles)|min(sales_bottles)|count(DISTINCT item_no)|
++-------------------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+|AMERICAN VODKAS          |3327|82086|1131375.6299999997|24.6726780883679  |13200             |1                 |177                    |
+|STRAIGHT BOURBON WHISKIES|2657|26228|626457.47         |9.871283402333459 |600               |1                 |272                    |
+|CANADIAN WHISKIES        |2174|27691|527876.3399999999 |12.73735050597976 |672               |1                 |129                    |
+|100% AGAVE TEQUILA       |1414|11735|340983.94000000006|8.2991513437058   |360               |1                 |221                    |
+|SPICED RUM               |929 |15627|301296.08999999997|16.821313240043057|900               |1                 |43                     |
+|WHISKEY LIQUEUR          |1287|30774|248186.94         |23.91142191142191 |1260              |1                 |76                     |
+|IMPORTED VODKAS          |772 |14555|234670.21000000002|18.85362694300518 |900               |1                 |64                     |
+|IRISH WHISKIES           |485 |7194 |197167.44999999992|14.83298969072165 |720               |1                 |54                     |
++-------------------------+----+-----+------------------+------------------+------------------+------------------+-----------------------+
+only showing top 8 rows
+
++------------+-------------------------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|store_city  |category_name            |n  |units|revenue           |avg(sales_bottles)|max(sales_bottles)|min(sales_bottles)|count(DISTINCT item_no)|
++------------+-------------------------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|DES MOINES  |AMERICAN VODKAS          |246|19309|316543.41000000003|78.49186991869918 |13200             |1                 |85                     |
+|IOWA CITY   |AMERICAN VODKAS          |142|12064|117869.91         |84.95774647887323 |4800              |1                 |71                     |
+|DES MOINES  |STRAIGHT BOURBON WHISKIES|152|3881 |95835.76000000001 |25.532894736842106|600               |1                 |79                     |
+|DES MOINES  |100% AGAVE TEQUILA       |158|2765 |82648.04999999999 |17.5              |228               |1                 |92                     |
+|CEDAR RAPIDS|AMERICAN VODKAS          |310|6288 |80227.17          |20.283870967741937|570               |1                 |89                     |
+|DES MOINES  |CANADIAN WHISKIES        |132|4003 |78946.37          |30.325757575757574|672               |1                 |52                     |
+|DES MOINES  |IRISH WHISKIES           |35 |1981 |60586.89          |56.6              |660               |2                 |20                     |
+|CEDAR RAPIDS|STRAIGHT BOURBON WHISKIES|243|2511 |57982.14000000001 |10.333333333333334|300               |1                 |107                    |
++------------+-------------------------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+only showing top 8 rows
+
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|month  |n  |units|revenue           |avg(sales_bottles)|max(sales_bottles)|min(sales_bottles)|count(DISTINCT item_no)|
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|2022-01|500|17790|325427.42000000004|35.58             |13200             |1                 |393                    |
+|2025-04|500|8314 |150637.52000000005|16.628            |2520              |1                 |397                    |
+|2024-05|500|7279 |144253.15         |14.558            |720               |1                 |406                    |
+|2025-11|500|10498|131194.0          |20.996            |4800              |1                 |398                    |
+|2025-10|500|6759 |127251.32         |13.518            |660               |1                 |392                    |
+|2023-10|500|6980 |126923.98999999999|13.96             |1560              |1                 |401                    |
+|2025-02|500|6614 |124499.69999999998|13.228            |900               |1                 |388                    |
+|2021-10|500|7665 |120625.82999999999|15.33             |480               |1                 |386                    |
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+only showing top 8 rows
+
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|item_no|n  |units|revenue           |avg(sales_bottles)|max(sales_bottles)|min(sales_bottles)|count(DISTINCT item_no)|
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+|38177  |105|18884|362767.7199999995 |179.84761904761905|13200             |1                 |1                      |
+|38178  |94 |7267 |207109.5          |77.30851063829788 |720               |1                 |1                      |
+|1799   |58 |4771 |132043.42         |82.25862068965517 |900               |2                 |1                      |
+|15627  |53 |2901 |89536.70999999999 |54.735849056603776|720               |3                 |1                      |
+|34368  |76 |6355 |80962.50000000004 |83.61842105263158 |900               |3                 |1                      |
+|10807  |86 |2890 |74253.64999999997 |33.604651162790695|672               |1                 |1                      |
+|34821  |58 |3325 |64180.59999999999 |57.327586206896555|1560              |1                 |1                      |
+|88296  |72 |1553 |63938.229999999996|21.569444444444443|360               |1                 |1                      |
++-------+---+-----+------------------+------------------+------------------+------------------+-----------------------+
+only showing top 8 rows
+
+Rows 30000
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|            line_id|store_city|pack|sales_bottles|sales_dollars|     category_name|ordered_on|state_bottle_cost|year|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|INV-33169400001-001|DES MOINES|  12|           24|       497.52| IMPORTED BRANDIES|2021-01-04|             NULL|2021|
+|INV-33169600150-001|DES MOINES|  12|           12|        243.0|100% AGAVE TEQUILA|2021-01-04|             NULL|2021|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+only showing top 2 rows
+
+Rows 3000
++-------------------+----------+----+-------------+-------------+-------------+----------+-----------------+----+
+|            line_id|store_city|pack|sales_bottles|sales_dollars|category_name|ordered_on|state_bottle_cost|year|
++-------------------+----------+----+-------------+-------------+-------------+----------+-----------------+----+
+|INV-84080700015-001|   OSCEOLA|   6|           12|        189.0|COCKTAILS/RTD|2025-07-01|             10.5|2025|
+|INV-84083400069-001|    WAUKEE|   6|           12|       180.72|COCKTAILS/RTD|2025-07-01|            10.04|2025|
++-------------------+----------+----+-------------+-------------+-------------+----------+-----------------+----+
+only showing top 2 rows
+
+Rows 30000
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|            line_id|store_city|pack|sales_bottles|sales_dollars|     category_name|ordered_on|state_bottle_cost|year|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+|INV-33169400001-001|DES MOINES|  12|           24|       497.52| IMPORTED BRANDIES|2021-01-04|             -1.0|2021|
+|INV-33169600150-001|DES MOINES|  12|           12|        243.0|100% AGAVE TEQUILA|2021-01-04|             -1.0|2021|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+
+only showing top 2 rows
+
+Rows 30000
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+------------+------------+
+|            line_id|store_city|pack|sales_bottles|sales_dollars|     category_name|ordered_on|state_bottle_cost|year|cost_missing|cost_display|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+------------+------------+
+|INV-33169400001-001|DES MOINES|  12|           24|       497.52| IMPORTED BRANDIES|2021-01-04|             NULL|2021|        true|         N/A|
+|INV-33169600150-001|DES MOINES|  12|           12|        243.0|100% AGAVE TEQUILA|2021-01-04|             NULL|2021|        true|         N/A|
++-------------------+----------+----+-------------+-------------+------------------+----------+-----------------+----+------------+------------+
+only showing top 2 rows
+
++--------------------+------------------+----------+----------+
+|               label|        root_units|    date_a|    date_b|
++--------------------+------------------+----------+----------+
+|WEST DES MOINES /...| 2.449489742783178|2021-01-04|2021-01-04|
+|   STORM LAKE / 5635|1.4142135623730951|2021-01-04|2021-01-04|
+|  IOWA FALLS / 77730| 2.449489742783178|2021-01-04|2021-01-04|
+|CEDAR RAPIDS / 19226|               2.0|2021-01-04|2021-01-04|
++--------------------+------------------+----------+----------+
+only showing top 4 rows
+
+Pandas and Spark agree on all city quantities.
++--------------------------------------------+----------------------------------------------+-------------------------+----------------------------+
+|type_place                                  |parts                                         |dummy_mail               |split_mail                  |
++--------------------------------------------+----------------------------------------------+-------------------------+----------------------------+
+|IMPORTED BRANDIES**DES MOINES               |[IMPORTED BRANDIES, DES MOINES]               |fake-2021@example.invalid|[fake, 2021@example.invalid]|
+|100% AGAVE TEQUILA**DES MOINES              |[100% AGAVE TEQUILA, DES MOINES]              |fake-2021@example.invalid|[fake, 2021@example.invalid]|
+|TEMPORARY & SPECIALTY PACKAGES**CEDAR RAPIDS|[TEMPORARY & SPECIALTY PACKAGES, CEDAR RAPIDS]|fake-2021@example.invalid|[fake, 2021@example.invalid]|
++--------------------------------------------+----------------------------------------------+-------------------------+----------------------------+
+only showing top 3 rows
+
++-----------+----+----+----+----+----+
+| store_city|2021|2022|2023|2024|2025|
++-----------+----+----+----+----+----+
+|     WAUKEE|1676|1998| 957| 957|1266|
+|FOREST CITY|  83|  51| 438|  88|  91|
+|      PELLA| 597| 667| 566| 434| 397|
+|     WAUKON|   6| 126|  18|  42|  37|
+|    DECORAH| 245| 211| 390| 366| 459|
+| CORALVILLE|1356|1963|1994|1667|1923|
++-----------+----+----+----+----+----+
+only showing top 6 rows
+
++-----------+----+----+
+| store_city|2021|2025|
++-----------+----+----+
+|     WAUKEE|  91|  97|
+|FOREST CITY|  18|  12|
+|      PELLA|  63|  45|
+|     WAUKON|   2|   5|
+|    DECORAH|  24|  34|
+| CORALVILLE| 153| 169|
++-----------+----+----+
+only showing top 6 rows
+
++-----------+-----------------------+-----------------------+-----------------------+-----------------------+
+| store_city|2021_sum(sales_bottles)|2021_avg(sales_dollars)|2025_sum(sales_bottles)|2025_avg(sales_dollars)|
++-----------+-----------------------+-----------------------+-----------------------+-----------------------+
+|     WAUKEE|                   1676|       283.956043956044|                   1266|      275.0771134020619|
+|FOREST CITY|                     83|      78.24444444444445|                     91|                 103.54|
+|      PELLA|                    597|     119.03460317460318|                    397|     174.59288888888887|
+|     WAUKON|                      6|                   98.1|                     37|     117.80799999999999|
+|    DECORAH|                    245|     148.99916666666667|                    459|      694.8541176470588|
+| CORALVILLE|                   1356|     144.47836601307188|                   1923|     253.46822485207096|
++-----------+-----------------------+-----------------------+-----------------------+-----------------------+
+only showing top 6 rows
+
++-----------+------------------+------------------+------------------+------------------+------------------+
+| store_city|              2021|              2022|              2023|              2024|              2025|
++-----------+------------------+------------------+------------------+------------------+------------------+
+|     WAUKEE|24.452874234023927|29.150860811205135|13.962649547709367|13.962649547709367|  18.4709658593522|
+|FOREST CITY|11.051930758988016| 6.790945406125166| 58.32223701731025|11.717709720372836|12.117177097203728|
+|      PELLA|22.435174746335964| 25.06576475009395|21.270199173243142|16.309658023299512|14.919203307027434|
+|     WAUKON|2.6200873362445414| 55.02183406113537| 7.860262008733624| 18.34061135371179|16.157205240174672|
+|    DECORAH|14.661879114302813| 12.62716935966487| 23.33931777378815|21.903052064631957|27.468581687612208|
+| CORALVILLE|15.230821071548917|22.048747613164103|22.396944850050545|18.724025609345166|21.599460855891273|
++-----------+------------------+------------------+------------------+------------------+------------------+
+only showing top 6 rows
+
++---------------+----+----+----+----+----+
+|store_city_year|2021|2022|2023|2024|2025|
++---------------+----+----+----+----+----+
+|      JEFFERSON|  22|  13|  18|  12|  17|
+|         NEWTON|  31|  37|  46|  49|  35|
+|     CORALVILLE| 153| 166| 166| 153| 169|
+|        CRESTON|  24|  21|  12|  14|  12|
+|          BOONE|  53|  33|  54|  42|  60|
+|        DECORAH|  24|  28|  40|  31|  34|
++---------------+----+----+----+----+----+
+only showing top 6 rows
+
++------------------------+---+----+
+|category_name_case_order|  0|   1|
++------------------------+---+----+
+|    AMERICAN FLAVORED...|668| 859|
+|       AMERICAN BRANDIES|364| 307|
+|    IMPORTED CORDIALS...|410| 343|
+|       IMPORTED SCHNAPPS|207| 240|
+|    IMPORTED CORDIALS...| 33|  43|
+|         AMERICAN VODKAS|638|2689|
++------------------------+---+----+
+only showing top 6 rows
+
++--------------------+--------------------+-----------------------+-----------------------+
+|<lambda>(store_city)|<lambda>(case_order)|<lambda>(sales_bottles)|<lambda>(sales_bottles)|
++--------------------+--------------------+-----------------------+-----------------------+
+|                   D|                case|                  large|   0.001742556254261...|
+|                   D|                case|                 medium|   8.333964694295022E-4|
+|                   C|                case|                  small|   3.788165770134101E-4|
+|                   C|               loose|                  small|   1.515266308053640...|
+|                   C|               loose|                  small|   1.515266308053640...|
++--------------------+--------------------+-----------------------+-----------------------+
+only showing top 5 rows
+
+== Physical Plan ==
+*(2) HashAggregate(keys=[letter#41062], functions=[count(1)])
++- Exchange hashpartitioning(letter#41062, 4), ENSURE_REQUIREMENTS, [plan_id=1578]
+   +- *(1) HashAggregate(keys=[letter#41062], functions=[partial_count(1)])
+      +- *(1) Project [pythonUDF0#41459 AS letter#41062]
+         +- BatchEvalPython [<lambda>(store_city#14)#41061], [pythonUDF0#41459]
+            +- InMemoryTableScan [store_city#14]
+                  +- InMemoryRelation [invoice_id#11, ordered_on#690, store_no#13, store_city#14, county_fips_code#15, county_name#16, category_name#17, vendor_name#18, item_no#19, im_desc#20, pack#89, bottle_volume_ml#570, state_bottle_cost#490, state_bottle_retail#530, sales_bottles#130, sales_dollars#410, month#27, line_id#28, catalog_variants#29, cost_values#30, catalog_cost#31, retail_values#32, catalog_price#33, catalog_date#34, ... 15 more fields], StorageLevel(disk, memory, deserialized, 1 replicas)
+                        +- *(1) Project [invoice_id#11, cast(ordered_on#12 as date) AS ordered_on#690, store_no#13, store_city#14, county_fips_code#15, county_name#16, category_name#17, vendor_name#18, item_no#19, im_desc#20, cast(pack#21 as int) AS pack#89, cast(bottle_volume_ml#22 as double) AS bottle_volume_ml#570, cast(state_bottle_cost#23 as double) AS state_bottle_cost#490, cast(state_bottle_retail#24 as double) AS state_bottle_retail#530, cast(sales_bottles#25 as int) AS sales_bottles#130, cast(sales_dollars#26 as double) AS sales_dollars#410, month#27, line_id#28, catalog_variants#29, cost_values#30, catalog_cost#31, retail_values#32, catalog_price#33, catalog_date#34, ... 15 more fields]
+                           +- FileScan csv [invoice_id#11,ordered_on#12,store_no#13,store_city#14,county_fips_code#15,county_name#16,category_name#17,vendor_name#18,item_no#19,im_desc#20,pack#21,bottle_volume_ml#22,state_bottle_cost#23,state_bottle_retail#24,sales_bottles#25,sales_dollars#26,month#27,line_id#28,catalog_variants#29,cost_values#30,catalog_cost#31,retail_values#32,catalog_price#33,catalog_date#34,... 15 more fields] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://127.0.0.1:9000/user/analyst/iowa/input/analysis.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<invoice_id:string,ordered_on:string,store_no:string,store_city:string,county_fips_code:str...
+
+
+seconds 1.4816310059977695
+== Physical Plan ==
+*(2) HashAggregate(keys=[letter#42047], functions=[count(1)])
++- Exchange hashpartitioning(letter#42047, 4), ENSURE_REQUIREMENTS, [plan_id=1611]
+   +- *(1) HashAggregate(keys=[letter#42047], functions=[partial_count(1)])
+      +- *(1) Project [substring(trim(store_city#14, None), 1, 1) AS letter#42047]
+         +- InMemoryTableScan [store_city#14]
+               +- InMemoryRelation [invoice_id#11, ordered_on#690, store_no#13, store_city#14, county_fips_code#15, county_name#16, category_name#17, vendor_name#18, item_no#19, im_desc#20, pack#89, bottle_volume_ml#570, state_bottle_cost#490, state_bottle_retail#530, sales_bottles#130, sales_dollars#410, month#27, line_id#28, catalog_variants#29, cost_values#30, catalog_cost#31, retail_values#32, catalog_price#33, catalog_date#34, ... 15 more fields], StorageLevel(disk, memory, deserialized, 1 replicas)
+                     +- *(1) Project [invoice_id#11, cast(ordered_on#12 as date) AS ordered_on#690, store_no#13, store_city#14, county_fips_code#15, county_name#16, category_name#17, vendor_name#18, item_no#19, im_desc#20, cast(pack#21 as int) AS pack#89, cast(bottle_volume_ml#22 as double) AS bottle_volume_ml#570, cast(state_bottle_cost#23 as double) AS state_bottle_cost#490, cast(state_bottle_retail#24 as double) AS state_bottle_retail#530, cast(sales_bottles#25 as int) AS sales_bottles#130, cast(sales_dollars#26 as double) AS sales_dollars#410, month#27, line_id#28, catalog_variants#29, cost_values#30, catalog_cost#31, retail_values#32, catalog_price#33, catalog_date#34, ... 15 more fields]
+                        +- FileScan csv [invoice_id#11,ordered_on#12,store_no#13,store_city#14,county_fips_code#15,county_name#16,category_name#17,vendor_name#18,item_no#19,im_desc#20,pack#21,bottle_volume_ml#22,state_bottle_cost#23,state_bottle_retail#24,sales_bottles#25,sales_dollars#26,month#27,line_id#28,catalog_variants#29,cost_values#30,catalog_cost#31,retail_values#32,catalog_price#33,catalog_date#34,... 15 more fields] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://127.0.0.1:9000/user/analyst/iowa/input/analysis.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<invoice_id:string,ordered_on:string,store_no:string,store_city:string,county_fips_code:str...
+
+
+seconds 0.8290932040108601
+SELECT store_city, SUM(sales_dollars) AS usd FROM orders WHERE sales_bottles>0 GROUP BY store_city HAVING COUNT(*)>=100 ORDER BY usd DESC
++---------------+------------------+
+|store_city     |usd               |
++---------------+------------------+
+|DES MOINES     |1143419.7500000028|
+|IOWA CITY      |406352.31000000023|
+|CEDAR RAPIDS   |401819.62000000064|
+|DAVENPORT      |306769.0700000005 |
+|WEST DES MOINES|277276.41000000027|
+|DUBUQUE        |173350.26000000007|
+|ANKENY         |171457.88000000006|
+|SIOUX CITY     |167431.98999999993|
++---------------+------------------+
+only showing top 8 rows
+
+SELECT line_id, CASE WHEN sales_bottles>=pack THEN 'case' ELSE 'loose' END AS size FROM orders WHERE sales_bottles > (SELECT AVG(sales_bottles) FROM orders)
++-------------------+-----+
+|line_id            |size |
++-------------------+-----+
+|INV-33169400001-001|case |
+|INV-33179700080-001|case |
+|INV-33181800046-001|case |
+|INV-33237700123-001|case |
+|INV-33237700193-001|loose|
+|INV-33241100070-001|case |
+|INV-33259300004-001|case |
+|INV-33259400051-001|case |
++-------------------+-----+
+only showing top 8 rows
+
+SELECT * FROM (SELECT year,store_city,sales_bottles FROM orders) PIVOT (SUM(sales_bottles) FOR year IN (2021,2022,2023,2024,2025))
++-------------+----+----+----+----+----+
+|store_city   |2021|2022|2023|2024|2025|
++-------------+----+----+----+----+----+
+|WAUKEE       |1676|1998|957 |957 |1266|
+|FOREST CITY  |83  |51  |438 |88  |91  |
+|PELLA        |597 |667 |566 |434 |397 |
+|WAUKON       |6   |126 |18  |42  |37  |
+|DECORAH      |245 |211 |390 |366 |459 |
+|CORALVILLE   |1356|1963|1994|1667|1923|
+|PLEASANT HILL|399 |530 |253 |468 |633 |
+|CRESTON      |248 |139 |66  |107 |80  |
++-------------+----+----+----+----+----+
+only showing top 8 rows
+
++-------------------+----------+----------+-------------+------------+---------+-----+---+--------+----------+--------+----+
+|line_id            |store_city|ordered_on|sales_bottles|overall_rank|city_rank|dense|seq|city_cum|global_cum|previous|next|
++-------------------+----------+----------+-------------+------------+---------+-----+---+--------+----------+--------+----+
+|INV-38419000011-001|ALBIA     |2021-07-16|6            |11925       |28       |4    |1  |6       |37962     |NULL    |12  |
+|INV-39403500012-001|ALBIA     |2021-08-20|12           |3009        |4        |3    |2  |18      |44508     |6       |6   |
+|INV-40006600009-001|ALBIA     |2021-09-11|6            |11925       |28       |4    |3  |24      |48555     |12      |12  |
+|INV-41285200019-001|ALBIA     |2021-10-22|12           |3009        |4        |3    |4  |36      |57685     |6       |6   |
+|INV-41711100023-001|ALBIA     |2021-11-05|6            |11925       |28       |4    |5  |42      |60137     |12      |12  |
+|INV-42812900004-001|ALBIA     |2021-12-10|12           |3009        |4        |3    |6  |54      |67489     |6       |6   |
+|INV-44234400003-001|ALBIA     |2022-01-28|6            |11925       |28       |4    |7  |60      |89429     |12      |6   |
+|INV-44234400024-001|ALBIA     |2022-01-28|6            |11925       |28       |4    |8  |66      |89435     |6       |2   |
+|INV-47005100008-001|ALBIA     |2022-04-29|2            |24250       |41       |5    |9  |68      |107718    |6       |12  |
+|INV-47218900002-001|ALBIA     |2022-05-06|12           |3009        |4        |3    |10 |80      |108936    |2       |12  |
+|INV-48265700005-001|ALBIA     |2022-06-10|12           |3009        |4        |3    |11 |92      |116187    |12      |12  |
+|INV-48871200006-001|ALBIA     |2022-07-01|12           |3009        |4        |3    |12 |104     |119693    |12      |12  |
++-------------------+----------+----------+-------------+------------+---------+-----+---+--------+----------+--------+----+
+only showing top 12 rows
+
+SELECT * FROM orders inner JOIN catalog USING (item_no)
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+|  49084|INV-33169400001-001|
+|  88540|INV-33169600150-001|
+|  61213|INV-33170200013-001|
++-------+-------------------+
+only showing top 3 rows
+
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+|  49084|INV-33169400001-001|
+|  88540|INV-33169600150-001|
+|  61213|INV-33170200013-001|
++-------+-------------------+
+only showing top 3 rows
+
+SELECT * FROM orders left JOIN catalog USING (item_no)
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+|  49084|INV-33169400001-001|
+|  88540|INV-33169600150-001|
+|  61213|INV-33170200013-001|
++-------+-------------------+
+only showing top 3 rows
+
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+|  49084|INV-33169400001-001|
+|  88540|INV-33169600150-001|
+|  61213|INV-33170200013-001|
++-------+-------------------+
+only showing top 3 rows
+
+SELECT * FROM orders right JOIN catalog USING (item_no)
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+| 100015|INV-49109300040-001|
+| 100026|               NULL|
+| 100040|               NULL|
++-------+-------------------+
+only showing top 3 rows
+
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+| 100015|INV-49109300040-001|
+| 100026|               NULL|
+| 100040|               NULL|
++-------+-------------------+
+only showing top 3 rows
+
+SELECT * FROM orders full JOIN catalog USING (item_no)
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+| 100015|INV-49109300040-001|
+| 100077|               NULL|
+|  10008|INV-34388900046-001|
++-------+-------------------+
+only showing top 3 rows
+
++-------+-------------------+
+|item_no|            line_id|
++-------+-------------------+
+| 100015|INV-49109300040-001|
+| 100077|               NULL|
+|  10008|INV-34388900046-001|
++-------+-------------------+
+only showing top 3 rows
+
+SELECT * FROM orders left anti JOIN catalog USING (item_no)
++-------+-------+
+|item_no|line_id|
++-------+-------+
++-------+-------+
+
++-------+-------+
+|item_no|line_id|
++-------+-------+
++-------+-------+
+
++-------+----------------+-----------+------------+-------------+-------------+------------+------------+-----------+
+|item_no|catalog_variants|cost_values|catalog_cost|retail_values|catalog_price|catalog_date|catalog_pack|pack_values|
++-------+----------------+-----------+------------+-------------+-------------+------------+------------+-----------+
+| 100026|               2|          1|        8.99|            1|        13.49|  2026-12-01|         6.0|          1|
+| 100040|               2|          1|       23.31|            1|        34.97|  2026-12-01|         6.0|          1|
+| 100077|               2|          1|       10.45|            1|        15.68|  2026-12-01|         6.0|          1|
+| 100104|               1|          1|        33.0|            1|         49.5|  2026-12-01|         6.0|          1|
+| 100109|               2|          1|        16.0|            1|         24.0|  2026-12-01|         6.0|          1|
++-------+----------------+-----------+------------+-------------+-------------+------------+------------+-----------+
+only showing top 5 rows
+
+joins.json {'inner': 30000, 'left': 30000, 'right': 38429, 'full': 38429, 'left_anti': 0}

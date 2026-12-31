@@ -1,0 +1,2 @@
+8.4 M  8.4 M  /user/analyst/iowa/formats/csv
+1.4 M  1.4 M  /user/analyst/iowa/formats/parquet

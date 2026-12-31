@@ -1,0 +1,6 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 13:21:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 13:22:00 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 0d:e4:a6:78:2a:84:e0:a7
+Spark 3.5.7 local-1798723322314 1798723319247 http://localhost:4040
+logistic At least one case | Case probability 90.2% Invalid input. Enter whole numbers within the displayed ranges.

@@ -1,0 +1,161 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 13:20:50 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 13:20:52 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 0a:8c:ca:a9:ae:03:4a:ba
+26/12/31 13:20:53 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+Spark 3.5.7 local-1798723253589 1798723250163 http://localhost:4041
+root
+ |-- line_id: string (nullable = true)
+ |-- ordered_on: date (nullable = true)
+ |-- item_no: string (nullable = true)
+ |-- sales_bottles: integer (nullable = true)
+ |-- store_city: string (nullable = true)
+ |-- category_name: string (nullable = true)
+ |-- pack: integer (nullable = true)
+ |-- bottle_volume_ml: double (nullable = true)
+ |-- mo: integer (nullable = true)
+ |-- weekday: integer (nullable = true)
+ |-- event_time: timestamp (nullable = true)
+
+Published part-00.csv
+Published part-01.csv
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------------------+----------+-------+-------------+------------+------------------------------+----+----------------+---+-------+-------------------+
+|line_id            |ordered_on|item_no|sales_bottles|store_city  |category_name                 |pack|bottle_volume_ml|mo |weekday|event_time         |
++-------------------+----------+-------+-------------+------------+------------------------------+----+----------------+---+-------+-------------------+
+|INV-33169400001-001|2021-01-04|49084  |24           |DES MOINES  |IMPORTED BRANDIES             |12  |375.0           |1  |0      |2021-01-04 00:00:00|
+|INV-33169600150-001|2021-01-04|88540  |12           |DES MOINES  |100% AGAVE TEQUILA            |12  |750.0           |1  |0      |2021-01-04 00:00:00|
+|INV-33170200013-001|2021-01-04|61213  |6            |CEDAR RAPIDS|TEMPORARY & SPECIALTY PACKAGES|6   |750.0           |1  |0      |2021-01-04 00:00:00|
+|INV-33170300007-001|2021-01-04|10789  |3            |CEDAR RAPIDS|CANADIAN WHISKIES             |44  |200.0           |1  |0      |2021-01-04 00:00:00|
++-------------------+----------+-------+-------------+------------+------------------------------+----+----------------+---+-------+-------------------+
+only showing top 4 rows
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++------------------------------------------+------------+-------+
+|window                                    |store_city  |bottles|
++------------------------------------------+------------+-------+
+|{2021-01-03 00:00:00, 2021-02-02 00:00:00}|CEDAR RAPIDS|431    |
+|{2021-01-03 00:00:00, 2021-02-02 00:00:00}|DAVENPORT   |361    |
+|{2021-01-03 00:00:00, 2021-02-02 00:00:00}|DUBUQUE     |177    |
+|{2021-01-03 00:00:00, 2021-02-02 00:00:00}|OSCEOLA     |12     |
++------------------------------------------+------------+-------+
+only showing top 4 rows
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++------+----------+-------+
+|window|store_city|bottles|
++------+----------+-------+
++------+----------+-------+
+
+Published part-02.csv
+Published part-03.csv
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++------+----------+-------+
+|window|store_city|bottles|
++------+----------+-------+
++------+----------+-------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++------------------------------------------+----------+-------+
+|window                                    |store_city|bottles|
++------------------------------------------+----------+-------+
+|{2021-04-03 00:00:00, 2021-05-03 00:00:00}|HARLAN    |129    |
+|{2021-02-02 00:00:00, 2021-03-04 00:00:00}|WATERLOO  |56     |
+|{2021-01-03 00:00:00, 2021-02-02 00:00:00}|BETTENDORF|128    |
+|{2021-03-04 00:00:00, 2021-04-03 00:00:00}|DAVENPORT |317    |
++------------------------------------------+----------+-------+
+only showing top 4 rows
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++------------------------------------------+---------------+-------+
+|window                                    |store_city     |bottles|
++------------------------------------------+---------------+-------+
+|{2021-07-02 00:00:00, 2021-08-01 00:00:00}|WINDSOR HEIGHTS|36     |
+|{2021-08-01 00:00:00, 2021-08-31 00:00:00}|CEDAR FALLS    |13     |
+|{2021-08-01 00:00:00, 2021-08-31 00:00:00}|CORALVILLE     |95     |
+|{2021-10-30 00:00:00, 2021-11-29 00:00:00}|SIOUX CITY     |734    |
++------------------------------------------+---------------+-------+
+only showing top 4 rows
+
+Watermark {'watermark': '2021-12-24T00:00:00.000Z'}
+Watermark {'watermark': '2021-12-24T00:00:00.000Z'}
+Published part-04.csv
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------+----------+-------+----------------+-------------+----------+
+|line_id|ordered_on|item_no|catalog_variants|sales_bottles|prediction|
++-------+----------+-------+----------------+-------------+----------+
++-------+----------+-------+----------------+-------------+----------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------+----------+-------+----------------+-------------+----------+
+|line_id|ordered_on|item_no|catalog_variants|sales_bottles|prediction|
++-------+----------+-------+----------------+-------------+----------+
++-------+----------+-------+----------------+-------------+----------+
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++-------------------+----------+-------+----------------+-------------+------------------+
+|line_id            |ordered_on|item_no|catalog_variants|sales_bottles|prediction        |
++-------------------+----------+-------+----------------+-------------+------------------+
+|INV-43469500084-001|2022-01-03|38006  |1               |12           |16.623565247425162|
+|INV-43469600043-001|2022-01-03|21480  |1               |12           |10.297279424783312|
+|INV-43469600054-001|2022-01-03|8828   |1               |6            |7.4875388974817545|
+|INV-43470400025-001|2022-01-03|34871  |1               |12           |15.667433408470702|
++-------------------+----------+-------+----------------+-------------+------------------+
+only showing top 4 rows
+
+Published part-05.csv
+Published part-06.csv
+Published part-07.csv
+Published part-08.csv
+Published part-09.csv
+Published part-10.csv
+Published part-11.csv
+Published part-12.csv
+Published part-13.csv
+Published part-14.csv
+Published part-15.csv
+Published part-16.csv
+Published part-17.csv
+Published part-18.csv
+Published part-19.csv
+Watermark {'watermark': '2025-12-24T00:00:00.000Z'}
+stream.json {'run': '1798723254', 'files': 20, 'rows': 30000, 'before_restart': [827, 827, 65357], 'after_restart': [827, 827, 65357], 'final': [4604, 4604, 363685], 'all_windows': 4679, 'unfinalized': 75, 'columns': ['rows', 'distinct_window_city', 'units']}
+Found 20 items
+-rw-r--r--   1 analyst supergroup     122529 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-00.csv
+-rw-r--r--   1 analyst supergroup     122264 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-01.csv
+-rw-r--r--   1 analyst supergroup     122013 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-02.csv
+-rw-r--r--   1 analyst supergroup     124349 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-03.csv
+-rw-r--r--   1 analyst supergroup     122497 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-04.csv
+-rw-r--r--   1 analyst supergroup     122567 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-05.csv
+-rw-r--r--   1 analyst supergroup     122333 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-06.csv
+-rw-r--r--   1 analyst supergroup     124456 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-07.csv
+-rw-r--r--   1 analyst supergroup     122149 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-08.csv
+-rw-r--r--   1 analyst supergroup     122226 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-09.csv
+-rw-r--r--   1 analyst supergroup     122552 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-10.csv
+-rw-r--r--   1 analyst supergroup     124792 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-11.csv
+-rw-r--r--   1 analyst supergroup     122473 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-12.csv
+-rw-r--r--   1 analyst supergroup     122606 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-13.csv
+-rw-r--r--   1 analyst supergroup     121940 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-14.csv
+-rw-r--r--   1 analyst supergroup     124213 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-15.csv
+-rw-r--r--   1 analyst supergroup     122228 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-16.csv
+-rw-r--r--   1 analyst supergroup     122882 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-17.csv
+-rw-r--r--   1 analyst supergroup     120226 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-18.csv
+-rw-r--r--   1 analyst supergroup     117384 2026-12-31 13:21 hdfs://127.0.0.1:9000/user/analyst/iowa/streams/1798723254/incoming/part-19.csv

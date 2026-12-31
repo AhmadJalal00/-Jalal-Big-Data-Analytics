@@ -1,0 +1,29 @@
+{
+  "engine": "SQLite in-memory rehearsal",
+  "before": [
+    500,
+    500
+  ],
+  "after": 1000,
+  "tags": 2000,
+  "sizes": {
+    "transactions": 500,
+    "stores": 136,
+    "items": 393
+  },
+  "run1": [
+    500,
+    500,
+    88403.46
+  ],
+  "run2": [
+    500,
+    500,
+    88403.46
+  ],
+  "one_dollar_test_change": [
+    500,
+    500,
+    88404.46
+  ]
+}

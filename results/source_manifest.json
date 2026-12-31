@@ -1,0 +1,14 @@
+{
+  "source_sales": "https://data.iowa.gov/catalog/dataset/1080",
+  "source_products": "https://data.iowa.gov/catalog/dataset/1029",
+  "sales_sha256": "52288903bab423dd4f25376b4f4911ae9f5dc389f47e743642ca895081216f00",
+  "products_sha256": "c4c7eae12a52f088ecffa76525f6e5a42d7d51b5c2334374cc90f5149a731d58",
+  "retrieved_utc": "2026-12-31T13:05:19.329234+00:00",
+  "archive_lines": 10922018,
+  "catalog_rows": 14124,
+  "catalog_keys": 11734,
+  "repeated_catalog_keys": 2372,
+  "sample_lines": 30000,
+  "seed": 7,
+  "method": "Lowest 500 sequential NumPy PCG64 priorities per month in sorted member and original CSV row order."
+}

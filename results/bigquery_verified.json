@@ -1,0 +1,325 @@
+{
+  "project": "probable-byway-517519-m7",
+  "student": "Jalal",
+  "method": "Connected BigQuery tools. Source files were loaded directly. Google Sheets and pandas_gbq authentication were not used for this run.",
+  "queries": [
+    {
+      "name": "transactions",
+      "kind": "bigquery#queryResponse",
+      "schema": {
+        "fields": [
+          {
+            "name": "rows_loaded",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      "jobReference": {
+        "projectId": "probable-byway-517519-m7",
+        "jobId": "job_LC2sX0R1VDYApij9tOxqLepfNS0d",
+        "location": "US"
+      },
+      "totalRows": "1",
+      "rows": [
+        {
+          "f": [
+            {
+              "v": "500"
+            }
+          ]
+        }
+      ],
+      "totalBytesProcessed": "0",
+      "jobComplete": true,
+      "queryId": "job_LC2sX0R1VDYApij9tOxqLepfNS0d",
+      "jobCreationReason": {
+        "code": "REQUESTED"
+      },
+      "totalBytesBilled": "0",
+      "totalSlotMs": "1412",
+      "location": "US",
+      "creationTime": "1798736802124",
+      "startTime": "1798736802213",
+      "endTime": "1798736804925",
+      "pageRowCount": "1",
+      "statementType": "SCRIPT"
+    },
+    {
+      "name": "stores",
+      "kind": "bigquery#queryResponse",
+      "schema": {
+        "fields": [
+          {
+            "name": "rows_loaded",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      "jobReference": {
+        "projectId": "probable-byway-517519-m7",
+        "jobId": "job_pnCCiPoPkR2CrjQfQWQigZF_XkHc",
+        "location": "US"
+      },
+      "totalRows": "1",
+      "rows": [
+        {
+          "f": [
+            {
+              "v": "136"
+            }
+          ]
+        }
+      ],
+      "totalBytesProcessed": "0",
+      "jobComplete": true,
+      "queryId": "job_pnCCiPoPkR2CrjQfQWQigZF_XkHc",
+      "jobCreationReason": {
+        "code": "REQUESTED"
+      },
+      "totalBytesBilled": "0",
+      "totalSlotMs": "966",
+      "location": "US",
+      "creationTime": "1798736809462",
+      "startTime": "1798736809517",
+      "endTime": "1798736811834",
+      "pageRowCount": "1",
+      "statementType": "SCRIPT"
+    },
+    {
+      "name": "items",
+      "kind": "bigquery#queryResponse",
+      "schema": {
+        "fields": [
+          {
+            "name": "rows_loaded",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      "jobReference": {
+        "projectId": "probable-byway-517519-m7",
+        "jobId": "job_RCgHd3njKtALIPvSgfGgoEThZ_1d",
+        "location": "US"
+      },
+      "totalRows": "1",
+      "rows": [
+        {
+          "f": [
+            {
+              "v": "393"
+            }
+          ]
+        }
+      ],
+      "totalBytesProcessed": "0",
+      "jobComplete": true,
+      "queryId": "job_RCgHd3njKtALIPvSgfGgoEThZ_1d",
+      "jobCreationReason": {
+        "code": "REQUESTED"
+      },
+      "totalBytesBilled": "0",
+      "totalSlotMs": "1074",
+      "location": "US",
+      "creationTime": "1798736819002",
+      "startTime": "1798736819045",
+      "endTime": "1798736821620",
+      "pageRowCount": "1",
+      "statementType": "SCRIPT"
+    },
+    {
+      "name": "reconciliation",
+      "kind": "bigquery#queryResponse",
+      "schema": {
+        "fields": [
+          {
+            "name": "rows_loaded",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "unique_lines",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "sales_usd",
+            "type": "NUMERIC",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "unmatched_stores",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "unmatched_items",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      "jobReference": {
+        "projectId": "probable-byway-517519-m7",
+        "jobId": "job_CgZT9bQE1-6exrrkPvbwihMM4r30",
+        "location": "US"
+      },
+      "totalRows": "1",
+      "rows": [
+        {
+          "f": [
+            {
+              "v": "500"
+            },
+            {
+              "v": "500"
+            },
+            {
+              "v": "88403.46"
+            },
+            {
+              "v": "0"
+            },
+            {
+              "v": "0"
+            }
+          ]
+        }
+      ],
+      "totalBytesProcessed": "28433",
+      "jobComplete": true,
+      "cacheHit": false,
+      "queryId": "job_CgZT9bQE1-6exrrkPvbwihMM4r30",
+      "jobCreationReason": {
+        "code": "REQUESTED"
+      },
+      "totalBytesBilled": "31457280",
+      "totalSlotMs": "28",
+      "location": "US",
+      "creationTime": "1798736840374",
+      "startTime": "1798736840467",
+      "endTime": "1798736840725",
+      "pageRowCount": "1",
+      "statementType": "SELECT"
+    },
+    {
+      "name": "two_sources_and_tags",
+      "kind": "bigquery#queryResponse",
+      "schema": {
+        "fields": [
+          {
+            "name": "combined_rows",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "tag_rows",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      "jobReference": {
+        "projectId": "probable-byway-517519-m7",
+        "jobId": "job_kbU27bWyhb3B2I0D-u2gXMTeoF30",
+        "location": "US"
+      },
+      "totalRows": "1",
+      "rows": [
+        {
+          "f": [
+            {
+              "v": "1000"
+            },
+            {
+              "v": "2000"
+            }
+          ]
+        }
+      ],
+      "totalBytesProcessed": "83938",
+      "jobComplete": true,
+      "queryId": "job_kbU27bWyhb3B2I0D-u2gXMTeoF30",
+      "jobCreationReason": {
+        "code": "REQUESTED"
+      },
+      "totalBytesBilled": "10485760",
+      "totalSlotMs": "2594",
+      "location": "US",
+      "creationTime": "1798737026797",
+      "startTime": "1798737026848",
+      "endTime": "1798737030440",
+      "pageRowCount": "1",
+      "statementType": "SCRIPT"
+    }
+  ],
+  "taxi": {
+    "month": 1,
+    "month_basis": "January chosen for the practice run. Instructor-assigned month and exact lab prompts remain unavailable.",
+    "kind": "bigquery#queryResponse",
+    "schema": {
+      "fields": [
+        {
+          "name": "invalid_time",
+          "type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "name": "invalid_distance",
+          "type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "name": "negative_fare",
+          "type": "INTEGER",
+          "mode": "NULLABLE"
+        },
+        {
+          "name": "high_tip",
+          "type": "INTEGER",
+          "mode": "NULLABLE"
+        }
+      ]
+    },
+    "jobReference": {
+      "projectId": "probable-byway-517519-m7",
+      "jobId": "job_Sv3xloZ0wF_9C4EYrw37chHg-v-S",
+      "location": "US"
+    },
+    "totalRows": "1",
+    "rows": [
+      {
+        "f": [
+          {
+            "v": "7552"
+          },
+          {
+            "v": "54840"
+          },
+          {
+            "v": "4214"
+          },
+          {
+            "v": "7011"
+          }
+        ]
+      }
+    ],
+    "totalBytesProcessed": "11752249848",
+    "jobComplete": true,
+    "queryId": "job_Sv3xloZ0wF_9C4EYrw37chHg-v-S",
+    "jobCreationReason": {
+      "code": "REQUESTED"
+    },
+    "totalBytesBilled": "11757682688",
+    "totalSlotMs": "171501",
+    "location": "US",
+    "creationTime": "1798736966735",
+    "startTime": "1798736966769",
+    "endTime": "1798736975390",
+    "pageRowCount": "1",
+    "statementType": "SCRIPT"
+  }
+}

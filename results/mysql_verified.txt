@@ -1,0 +1,9 @@
+MySQL 8.4 in isolated Docker container. Two identical loads.
+table_name	row_count	unique_keys	usd
+transactions	500	500	88403.46
+table_name	row_count
+stores	136
+table_name	row_count
+items	393
+joined_rows	usd
+500	88403.46

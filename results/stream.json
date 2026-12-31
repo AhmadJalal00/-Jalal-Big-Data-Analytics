@@ -1,0 +1,27 @@
+{
+  "run": "1798723254",
+  "files": 20,
+  "rows": 30000,
+  "before_restart": [
+    827,
+    827,
+    65357
+  ],
+  "after_restart": [
+    827,
+    827,
+    65357
+  ],
+  "final": [
+    4604,
+    4604,
+    363685
+  ],
+  "all_windows": 4679,
+  "unfinalized": 75,
+  "columns": [
+    "rows",
+    "distinct_window_city",
+    "units"
+  ]
+}

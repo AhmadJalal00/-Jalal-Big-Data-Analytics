@@ -1,0 +1,11 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 13:22:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 13:22:55 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 08:27:cd:38:d5:12:ca:f6
+Spark 3.5.7 local-1798723376852 1798723374343 http://localhost:4040
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.util.SizeEstimator$ (file:/usr/local/lib/python3.10/dist-packages/pyspark/jars/spark-core_2.12-3.5.7.jar) to field java.math.BigInteger.mag
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.util.SizeEstimator$
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+forest At least one case | Case probability 60.8% Invalid input. Enter whole numbers within the displayed ranges.

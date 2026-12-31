@@ -1,0 +1,462 @@
+Seed 7 sample
+            invoice_id  ordered_on store_no       store_city county_fips_code county_name            category_name           vendor_name item_no               im_desc  pack  bottle_volume_ml  state_bottle_cost  state_bottle_retail  sales_bottles  sales_dollars    month              line_id
+1252   INV-35091900075  2021-03-17     2620  WINDSOR HEIGHTS            19153        POLK  AMERICAN FLAVORED VODKA     PHILLIPS BEVERAGE   41704         UV RED CHERRY    12               750                NaN                  NaN              3          31.50  2021-03  INV-35091900075-001
+10444  INV-51624200070  2022-09-28     2545        IOWA CITY            19103     JOHNSON        AMERICAN SCHNAPPS       JIM BEAM BRANDS   82786  DEKUYPER BUTTERSHOTS    12               750                NaN                  NaN              6          60.78  2022-09  INV-51624200070-001
+8994   INV-48842000007  2022-06-30     2621       SIOUX CITY            19193    WOODBURY          SCOTCH WHISKIES       DIAGEO AMERICAS    5346    JOHNNIE WALKER RED    12               750                NaN                  NaN              2          40.50  2022-06  INV-48842000007-001
+7463   INV-46052200009  2022-03-30     2614        DAVENPORT            19163       SCOTT       SINGLE MALT SCOTCH     PERNOD RICARD USA    5842        GLENLIVET 14YR     6               750                NaN                  NaN              6         256.32  2022-03  INV-46052200009-001
+1910   INV-36132200050  2021-04-26     2662        MUSCATINE            19139   MUSCATINE          WHISKEY LIQUEUR  SAZERAC COMPANY  INC   86887      SOUTHERN COMFORT    12              1000                NaN                  NaN             12         233.52  2021-04  INV-36132200050-001
+(100, 18)
+invoice_id             string[python]
+ordered_on                     object
+store_no               string[python]
+store_city                     object
+county_fips_code       string[python]
+county_name                    object
+category_name                  object
+vendor_name                    object
+item_no                string[python]
+im_desc                        object
+pack                            int64
+bottle_volume_ml                int64
+state_bottle_cost             float64
+state_bottle_retail           float64
+sales_bottles                   int64
+sales_dollars                 float64
+month                          object
+line_id                        object
+dtype: object
+<class 'pandas.core.frame.DataFrame'>
+Index: 100 entries, 1252 to 12014
+Data columns (total 18 columns):
+ #   Column               Non-Null Count  Dtype  
+---  ------               --------------  -----  
+ 0   invoice_id           100 non-null    string 
+ 1   ordered_on           100 non-null    object 
+ 2   store_no             100 non-null    string 
+ 3   store_city           100 non-null    object 
+ 4   county_fips_code     100 non-null    string 
+ 5   county_name          100 non-null    object 
+ 6   category_name        100 non-null    object 
+ 7   vendor_name          100 non-null    object 
+ 8   item_no              100 non-null    string 
+ 9   im_desc              100 non-null    object 
+ 10  pack                 100 non-null    int64  
+ 11  bottle_volume_ml     100 non-null    int64  
+ 12  state_bottle_cost    10 non-null     float64
+ 13  state_bottle_retail  10 non-null     float64
+ 14  sales_bottles        100 non-null    int64  
+ 15  sales_dollars        100 non-null    float64
+ 16  month                100 non-null    object 
+ 17  line_id              100 non-null    object 
+dtypes: float64(3), int64(3), object(8), string(4)
+memory usage: 14.8+ KB
+invoice_id              0
+ordered_on              0
+store_no                0
+store_city              0
+county_fips_code        0
+county_name             0
+category_name           0
+vendor_name             0
+item_no                 0
+im_desc                 0
+pack                    0
+bottle_volume_ml        0
+state_bottle_cost      90
+state_bottle_retail    90
+sales_bottles           0
+sales_dollars           0
+month                   0
+line_id                 0
+dtype: int64
+0
+             pack  bottle_volume_ml  state_bottle_cost  state_bottle_retail  sales_bottles  sales_dollars
+count  100.000000        100.000000          10.000000            10.000000     100.000000     100.000000
+mean    10.830000        796.250000           9.183000            13.776000      11.800000     211.946900
+std      5.736741        447.345919           5.210223             7.816331      26.562296     667.633845
+min      1.000000         50.000000           1.840000             2.760000       1.000000       6.750000
+25%      6.000000        750.000000           6.125000             9.187500       3.750000      64.350000
+50%     12.000000        750.000000           8.455000            12.685000       6.000000     103.560000
+75%     12.000000        750.000000          11.287500            16.935000      12.000000     182.520000
+max     48.000000       1750.000000          19.000000            28.500000     246.000000    6642.000000
+             invoice_id  ordered_on store_no    store_city county_fips_code county_name              category_name      vendor_name item_no               im_desc    month              line_id
+count               100         100      100           100              100         100                        100              100     100                   100      100                  100
+unique              100          96       62            42               30          30                         31               28      95                    92       44                  100
+top     INV-35091900075  2023-11-08     2620  CEDAR RAPIDS            19153        POLK  STRAIGHT BOURBON WHISKIES  JIM BEAM BRANDS   18348  TITOS HANDMADE VODKA  2022-12  INV-35091900075-001
+freq                  1           2        4             8               23          23                         10               17       2                     2        6                    1
+invoice_id 100 <StringArray>
+['INV-35091900075', 'INV-51624200070', 'INV-48842000007', 'INV-46052200009',
+ 'INV-36132200050']
+Length: 5, dtype: string invoice_id
+INV-35091900075    1
+INV-77622400003    1
+INV-48842000007    1
+Name: count, dtype: Int64
+ordered_on 96 ['2021-03-17' '2022-09-28' '2022-06-30' '2022-03-30' '2021-04-26'] ordered_on
+2023-11-08    2
+2022-01-13    2
+2023-08-30    2
+Name: count, dtype: int64
+store_no 62 <StringArray>
+['2620', '2545', '2621', '2614', '2662']
+Length: 5, dtype: string store_no
+2620    4
+2633    4
+2670    4
+Name: count, dtype: Int64
+store_city 42 ['WINDSOR HEIGHTS' 'IOWA CITY' 'SIOUX CITY' 'DAVENPORT' 'MUSCATINE'] store_city
+CEDAR RAPIDS    8
+DES MOINES      7
+DAVENPORT       7
+Name: count, dtype: int64
+county_fips_code 30 <StringArray>
+['19153', '19103', '19193', '19163', '19139']
+Length: 5, dtype: string county_fips_code
+19153    23
+19113    12
+19163    10
+Name: count, dtype: Int64
+county_name 30 ['POLK' 'JOHNSON' 'WOODBURY' 'SCOTT' 'MUSCATINE'] county_name
+POLK     23
+LINN     12
+SCOTT    10
+Name: count, dtype: int64
+category_name 31 ['AMERICAN FLAVORED VODKA' 'AMERICAN SCHNAPPS' 'SCOTCH WHISKIES'
+ 'SINGLE MALT SCOTCH' 'WHISKEY LIQUEUR'] category_name
+STRAIGHT BOURBON WHISKIES    10
+AMERICAN VODKAS               7
+WHISKEY LIQUEUR               6
+Name: count, dtype: int64
+vendor_name 28 ['PHILLIPS BEVERAGE' 'JIM BEAM BRANDS' 'DIAGEO AMERICAS'
+ 'PERNOD RICARD USA' 'SAZERAC COMPANY  INC'] vendor_name
+JIM BEAM BRANDS         17
+SAZERAC COMPANY  INC    14
+DIAGEO AMERICAS          8
+Name: count, dtype: int64
+item_no 95 <StringArray>
+['41704', '82786', '5346', '5842', '86887']
+Length: 5, dtype: string item_no
+18348    2
+88294    2
+36904    2
+Name: count, dtype: Int64
+im_desc 92 ['UV RED CHERRY' 'DEKUYPER BUTTERSHOTS' 'JOHNNIE WALKER RED'
+ 'GLENLIVET 14YR' 'SOUTHERN COMFORT'] im_desc
+TITOS HANDMADE VODKA     2
+JIM BEAM DOUBLE OAK      2
+KESSLER BLEND WHISKEY    2
+Name: count, dtype: int64
+month 44 ['2021-03' '2022-09' '2022-06' '2022-03' '2021-04'] month
+2022-12    6
+2021-03    5
+2025-08    5
+Name: count, dtype: int64
+line_id 100 ['INV-35091900075-001' 'INV-51624200070-001' 'INV-48842000007-001'
+ 'INV-46052200009-001' 'INV-36132200050-001'] line_id
+INV-35091900075-001    1
+INV-53688900067-001    1
+INV-73307800021-001    1
+Name: count, dtype: int64
+ordered_on       2021  2022  2023  2024  2025
+store_city                                   
+ALGONA              2     0     1     0     0
+ALTOONA             0     0     0     1     0
+AMES                0     1     0     1     0
+ANKENY              0     0     0     0     1
+BETTENDORF          1     0     1     0     0
+BOONE               1     0     0     0     0
+BURLINGTON          0     1     0     0     0
+CARROLL             0     1     0     0     0
+CEDAR FALLS         0     1     0     0     0
+CEDAR RAPIDS        1     1     2     4     0
+CLINTON             0     0     0     1     0
+CORALVILLE          1     2     0     1     1
+CORNING             0     1     0     0     0
+COUNCIL BLUFFS      0     1     0     2     0
+CRESCO              0     0     0     1     0
+DAVENPORT           1     1     2     2     1
+DECORAH             0     0     0     1     1
+DENISON             0     0     1     0     0
+DES MOINES          0     2     0     1     4
+DUBUQUE             0     1     0     0     1
+ELDRIDGE            0     0     0     0     1
+FORT DODGE          0     0     1     0     0
+GRIMES              0     0     0     0     1
+INDIANOLA           0     1     0     0     0
+IOWA CITY           1     1     0     0     0
+IOWA FALLS          0     0     1     0     0
+JOHNSTON            0     0     0     0     1
+LEON                1     0     0     0     0
+MARION              0     2     0     1     1
+MASON CITY          1     1     0     2     2
+MUSCATINE           1     0     1     0     1
+ORANGE CITY         0     1     0     0     0
+OTTUMWA             1     0     0     0     0
+RED OAK             1     1     0     0     0
+SIOUX CITY          0     2     0     0     1
+SPENCER             0     0     1     0     1
+URBANDALE           0     0     0     1     1
+WATERLOO            1     0     1     1     1
+WAUKEE              1     0     0     0     0
+WAVERLY             0     0     0     1     0
+WEST DES MOINES     1     2     0     2     1
+WINDSOR HEIGHTS     2     0     1     0     1
+All selected rows
+        invoice_id  ordered_on store_no    store_city county_fips_code county_name                   category_name               vendor_name item_no                                                   im_desc  pack  bottle_volume_ml  state_bottle_cost  state_bottle_retail  sales_bottles  sales_dollars    month              line_id
+0  INV-33169400001  2021-01-04     2528    DES MOINES            19153        POLK               IMPORTED BRANDIES    REMY COINTREAU USA INC   49084                             REMY MARTIN 1738 ACCORD ROYAL    12               375                NaN                  NaN             24         497.52  2021-01  INV-33169400001-001
+1  INV-33169600150  2021-01-04     2528    DES MOINES            19153        POLK              100% AGAVE TEQUILA           JIM BEAM BRANDS   88540                                        HORNITOS LIME SHOT    12               750                NaN                  NaN             12         243.00  2021-01  INV-33169600150-001
+2  INV-33170200013  2021-01-04     2647  CEDAR RAPIDS            19113        LINN  TEMPORARY & SPECIALTY PACKAGES  CONSTELLATION BRANDS INC   61213  HIGH WEST OLD FASHIONED BARREL FINISHED COCKTAIL WHISKEY     6               750                NaN                  NaN              6         255.06  2021-01  INV-33170200013-001
+3  INV-33170300007  2021-01-04     2647  CEDAR RAPIDS            19113        LINN               CANADIAN WHISKIES           DIAGEO AMERICAS   10789                                       CROWN ROYAL VANILLA    44               200                NaN                  NaN              3          21.24  2021-01  INV-33170300007-001
+4  INV-33170300106  2021-01-04     2647  CEDAR RAPIDS            19113        LINN    IMPORTED CORDIALS & LIQUEURS           JIM BEAM BRANDS   67006                                      MIDORI MELON LIQUEUR    12               750                NaN                  NaN              3          51.72  2021-01  INV-33170300106-001
+(30000, 18)
+invoice_id             string[python]
+ordered_on                     object
+store_no               string[python]
+store_city                     object
+county_fips_code       string[python]
+county_name                    object
+category_name                  object
+vendor_name                    object
+item_no                string[python]
+im_desc                        object
+pack                            int64
+bottle_volume_ml                int64
+state_bottle_cost             float64
+state_bottle_retail           float64
+sales_bottles                   int64
+sales_dollars                 float64
+month                          object
+line_id                        object
+dtype: object
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 30000 entries, 0 to 29999
+Data columns (total 18 columns):
+ #   Column               Non-Null Count  Dtype  
+---  ------               --------------  -----  
+ 0   invoice_id           30000 non-null  string 
+ 1   ordered_on           30000 non-null  object 
+ 2   store_no             30000 non-null  string 
+ 3   store_city           29996 non-null  object 
+ 4   county_fips_code     29996 non-null  string 
+ 5   county_name          29996 non-null  object 
+ 6   category_name        30000 non-null  object 
+ 7   vendor_name          30000 non-null  object 
+ 8   item_no              30000 non-null  string 
+ 9   im_desc              30000 non-null  object 
+ 10  pack                 30000 non-null  int64  
+ 11  bottle_volume_ml     30000 non-null  int64  
+ 12  state_bottle_cost    3000 non-null   float64
+ 13  state_bottle_retail  3000 non-null   float64
+ 14  sales_bottles        30000 non-null  int64  
+ 15  sales_dollars        30000 non-null  float64
+ 16  month                30000 non-null  object 
+ 17  line_id              30000 non-null  object 
+dtypes: float64(3), int64(3), object(8), string(4)
+memory usage: 4.1+ MB
+invoice_id                 0
+ordered_on                 0
+store_no                   0
+store_city                 4
+county_fips_code           4
+county_name                4
+category_name              0
+vendor_name                0
+item_no                    0
+im_desc                    0
+pack                       0
+bottle_volume_ml           0
+state_bottle_cost      27000
+state_bottle_retail    27000
+sales_bottles              0
+sales_dollars              0
+month                      0
+line_id                    0
+dtype: int64
+0
+               pack  bottle_volume_ml  state_bottle_cost  state_bottle_retail  sales_bottles  sales_dollars
+count  30000.000000      30000.000000        3000.000000          3000.000000   30000.000000   30000.000000
+mean      10.705333        863.379167          15.831087            23.809703      12.260100     202.588783
+std        6.994508        515.676731          69.530765           104.292448      88.510951    1617.141758
+min        1.000000         20.000000           1.000000             1.000000       1.000000       1.340000
+25%        6.000000        750.000000           7.000000            11.000000       3.000000      54.000000
+50%       12.000000        750.000000          11.000000            17.000000       6.000000      99.000000
+75%       12.000000       1000.000000          17.490000            26.240000      12.000000     180.000000
+max       60.000000       5250.000000        3750.000000          5625.000000   13200.000000  250932.000000
+        invoice_id  ordered_on store_no    store_city county_fips_code county_name    category_name           vendor_name item_no               im_desc    month              line_id
+count        30000       30000    30000         29996            29996       29996            30000                 30000   30000                 30000    30000                30000
+unique       29441        1387      199            97               73          73               48                   182    3305                  2751       60                30000
+top     INV-871326  2022-08-31     2633  CEDAR RAPIDS            19153        POLK  AMERICAN VODKAS  SAZERAC COMPANY  INC   11788  TITOS HANDMADE VODKA  2021-01  INV-33169400001-001
+freq             7          48      843          2775             6298        6298             3327                  4504     163                   412      500                    1
+invoice_id 29441 <StringArray>
+['INV-33169400001', 'INV-33169600150', 'INV-33170200013', 'INV-33170300007',
+ 'INV-33170300106']
+Length: 5, dtype: string invoice_id
+INV-871326    7
+INV-872729    6
+INV-875478    5
+Name: count, dtype: Int64
+ordered_on 1387 ['2021-01-04' '2021-01-05' '2021-01-06' '2021-01-07' '2021-01-08'] ordered_on
+2022-08-31    48
+2024-09-05    47
+2022-05-11    45
+Name: count, dtype: int64
+store_no 199 <StringArray>
+['2528', '2647', '2552', '2568', '2648']
+Length: 5, dtype: string store_no
+2633    843
+2647    645
+2572    598
+Name: count, dtype: Int64
+store_city 97 ['DES MOINES' 'CEDAR RAPIDS' 'WEST DES MOINES' 'JEFFERSON' 'CARROLL'] store_city
+CEDAR RAPIDS    2775
+DES MOINES      2322
+DAVENPORT       1589
+Name: count, dtype: int64
+county_fips_code 73 <StringArray>
+['19153', '19113', '19073', '19027', '19021']
+Length: 5, dtype: string county_fips_code
+19153    6298
+19113    3149
+19163    2195
+Name: count, dtype: Int64
+county_name 73 ['POLK' 'LINN' 'GREENE' 'CARROLL' 'BUENA VISTA'] county_name
+POLK     6298
+LINN     3149
+SCOTT    2195
+Name: count, dtype: int64
+category_name 48 ['IMPORTED BRANDIES' '100% AGAVE TEQUILA' 'TEMPORARY & SPECIALTY PACKAGES'
+ 'CANADIAN WHISKIES' 'IMPORTED CORDIALS & LIQUEURS'] category_name
+AMERICAN VODKAS              3327
+STRAIGHT BOURBON WHISKIES    2657
+CANADIAN WHISKIES            2174
+Name: count, dtype: int64
+vendor_name 182 ['REMY COINTREAU USA INC' 'JIM BEAM BRANDS' 'CONSTELLATION BRANDS INC'
+ 'DIAGEO AMERICAS' 'SAZERAC NORTH AMERICA'] vendor_name
+SAZERAC COMPANY  INC    4504
+DIAGEO AMERICAS         4123
+JIM BEAM BRANDS         2916
+Name: count, dtype: int64
+item_no 3305 <StringArray>
+['49084', '88540', '61213', '10789', '67006']
+Length: 5, dtype: string item_no
+11788    163
+36308    145
+65013    144
+Name: count, dtype: Int64
+im_desc 2751 ['REMY MARTIN 1738 ACCORD ROYAL' 'HORNITOS LIME SHOT'
+ 'HIGH WEST OLD FASHIONED BARREL FINISHED COCKTAIL WHISKEY'
+ 'CROWN ROYAL VANILLA' 'MIDORI MELON LIQUEUR'] im_desc
+TITOS HANDMADE VODKA         412
+BLACK VELVET                 376
+FIREBALL CINNAMON WHISKEY    371
+Name: count, dtype: int64
+month 60 ['2021-01' '2021-02' '2021-03' '2021-04' '2021-05'] month
+2021-01    500
+2021-02    500
+2023-09    500
+Name: count, dtype: int64
+line_id 30000 ['INV-33169400001-001' 'INV-33169600150-001' 'INV-33170200013-001'
+ 'INV-33170300007-001' 'INV-33170300106-001'] line_id
+INV-33169400001-001    1
+INV-69735900203-001    1
+INV-69763300016-001    1
+Name: count, dtype: int64
+ordered_on       2021  2022  2023  2024  2025
+store_city                                   
+ALBIA               6    11     6     9     9
+ALGONA             40    26    33    32    23
+ALTOONA            77    69    83    81    71
+AMES              134   121    96   118   112
+ANKENY            170   165   155   162   163
+ATLANTIC           39    32    40    34    35
+BEDFORD            15    11    11     8     8
+BETTENDORF         90   108   129   112   104
+BOONE              53    33    54    42    60
+BURLINGTON        101    87    89    74    71
+CARROLL            61    45    59    88    39
+CEDAR FALLS       107   131   115   107   138
+CEDAR RAPIDS      561   545   544   590   535
+CENTERVILLE        26    16     7    13     9
+CHARITON           50    37    28    25    25
+CHARLES CITY       43    44    39    51    36
+CHEROKEE            7     9    10    15     8
+CLARINDA           19     9    17    11    10
+CLINTON            68    79    85    69    72
+CLIVE               2     2     3     3     3
+CORALVILLE        153   166   166   153   169
+CORNING            19    19    13    12    13
+CORYDON             8     8     8     2     6
+COUNCIL BLUFFS    153   122   165   129   148
+CRESCO              4     5    10     8     5
+CRESTON            24    21    12    14    12
+CUMMING             0     0     0     5     4
+DAVENPORT         341   319   332   285   312
+DECORAH            24    28    40    31    34
+DENISON            23    29    31    27    34
+DES MOINES        438   500   437   461   486
+DUBUQUE           189   191   185   180   208
+DYERSVILLE          3     6     7    14    21
+ELDORA              7     5     4     9     7
+ELDRIDGE            0     0     9    26    28
+EMMETSBURG          9     8    10    13    12
+ESTHERVILLE        32    25    17    26    17
+FAIRFIELD          24    25    29    22    23
+FOREST CITY        18     5    14    11    12
+FORT DODGE         64    49    64    68    62
+FORT MADISON       28    25    20    24    21
+GARNER              5    16     4     8     6
+GRIMES             22    73    69    86    79
+GRINNELL           16    17    15    16    13
+HAMPTON             4     4     5     6    10
+HARLAN             42    45    42    25    34
+HUMBOLDT           20    24    26    31    21
+INDEPENDENCE        2     6    13     9    10
+INDIANOLA          38    37    61    60    53
+IOWA CITY         225   190   249   246   215
+IOWA FALLS         32    34    36    38    34
+JEFFERSON          22    13    18    12    17
+JOHNSTON           36    36    39    40    32
+KEOKUK             48    59    44    59    60
+KNOXVILLE          16    22    20    16    27
+LAMONI              6     7     2     5     3
+LE MARS            27    36    28    33    35
+LEON                5     2     8     4     7
+MANCHESTER          5     5     7     6     6
+MAQUOKETA           8     8     7    10    17
+MARION             67    91    77    66    73
+MARSHALLTOWN       34    75    72    92    82
+MASON CITY        148   138   153   195   174
+MONTICELLO          0    12    22    12    14
+MOUNT AYR          12    10    17     4    12
+MOUNT PLEASANT     38    56    40    30    46
+MUSCATINE         125   121   126   113   128
+NEVADA              2     8    11    12    14
+NEWTON             31    37    46    49    35
+OELWEIN             9     9    12    11    10
+ORANGE CITY         5    11    15    14    12
+OSCEOLA            17    21    11    20     9
+OSKALOOSA          13    11     8    11    11
+OTTUMWA           110   111   115   120   127
+PELLA              63    65    46    46    45
+PERRY              18    21    16    19    21
+PLEASANT HILL      42    53    31    50    56
+RED OAK            27    34    28    27    30
+SHELDON            34    29    27    29    20
+SHENANDOAH         30    32    19    22    22
+SIOUX CENTER       27    41    21    28    14
+SIOUX CITY        220   197   144   133   127
+SPENCER            82    68    66    63    70
+SPIRIT LAKE        50    58    89    92   100
+STORM LAKE         75    65    56    35    36
+TOLEDO             13    10     9     7    10
+URBANDALE          68    79    72    78   124
+VINTON             11    13     8    12    19
+WASHINGTON         48    23    10    14    14
+WATERLOO          188   183   233   215   176
+WAUKEE             91    84    74    81    97
+WAUKON              2     2     3     3     5
+WAVERLY            68    89    68    73    69
+WEBSTER CITY       55    40    39    34    45
+WEST DES MOINES   303   259   273   247   233
+WINDSOR HEIGHTS    53    58    65    60    61
+WINTERSET          12    14     9     9    13

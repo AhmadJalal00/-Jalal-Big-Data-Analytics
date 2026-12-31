@@ -1,0 +1,8 @@
+{
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1kR9MwdymgqBGdU-HinB1iqeWXgRlKQdk8Gy1kYsxkeo/edit",
+  "formula": "=QUERY(Transactions!A:J,\"select C,E,G,H,I where A is not null\",1)",
+  "before_rows": 500,
+  "after_rows": 501,
+  "added_line_id": "INV-38556500077-001",
+  "publication": "Private. Public web publishing and Power BI Web refresh have not been performed."
+}

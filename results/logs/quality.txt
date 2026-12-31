@@ -1,0 +1,18 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 13:14:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 13:15:01 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: e4:65:e4:24:ce:a6:50:5a
+26/12/31 13:15:05 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+Spark 3.5.7 local-1798722905811 1798722898331 http://localhost:4041
+quality.json {'baseline': {'missing_id': 0, 'duplicate_key': 0, 'missing_city': 4, 'missing_cost': 27000, 'missing_item': 0, 'invalid_pack': 0, 'invalid_volume': 0, 'invalid_quantity': 0, 'negative_sales': 0, 'negative_cost': 0, 'stale_date': 0, 'future_date': 0, 'missing_date': 0, 'price_mismatch': 760, 'case_mismatch': 0, 'wrong_year': 0}, 'after_injection': {'missing_id': 1, 'duplicate_key': 2, 'missing_city': 5, 'missing_cost': 27001, 'missing_item': 1, 'invalid_pack': 1, 'invalid_volume': 1, 'invalid_quantity': 1, 'negative_sales': 1, 'negative_cost': 1, 'stale_date': 1, 'future_date': 1, 'missing_date': 1, 'price_mismatch': 763, 'case_mismatch': 2, 'wrong_year': 3}, 'seed': 7, 'targets': {'missing_id': 28369, 'missing_city': 27652, 'missing_cost': 28664, 'missing_item': 27208, 'invalid_pack': 27313, 'invalid_volume': 29848, 'invalid_quantity': 27412, 'negative_sales': 28543, 'negative_cost': 27250, 'stale_date': 29440, 'future_date': 27915, 'missing_date': 27162, 'price_mismatch': 27375, 'case_mismatch': 28830, 'wrong_year': 28761, 'duplicate_key': 27303}, 'detected': {'missing_id': True, 'missing_city': True, 'missing_cost': True, 'missing_item': True, 'invalid_pack': True, 'invalid_volume': True, 'invalid_quantity': True, 'negative_sales': True, 'negative_cost': True, 'stale_date': True, 'future_date': True, 'missing_date': True, 'price_mismatch': True, 'case_mismatch': True, 'wrong_year': True, 'duplicate_key': True}}
++------+-------------+------------------------+--------------------+----------------------------------------------------------------+---------+
+|row_id|sales_bottles|dummy_email             |masked              |pseudonym                                                       |size_band|
++------+-------------+------------------------+--------------------+----------------------------------------------------------------+---------+
+|1     |24           |example1@example.invalid|e***@example.invalid|a71849bbd1318f6adc33038b88d242f2af27060473441b9228a0548c7b1e086d|13+      |
+|2     |12           |example2@example.invalid|e***@example.invalid|11b560207b710ba6975d8985678b48a7b0a44bb3f2188b3901dda09a1c3696dc|6-12     |
+|3     |6            |example3@example.invalid|e***@example.invalid|9a7af40e42cbae7d78a786caefc18898a74b1cf8bd258422d6b0424930c7b525|6-12     |
+|4     |3            |example4@example.invalid|e***@example.invalid|f3afeb55c9a08c84088d375aaaa7d0a662a1a9833fecc346f141d533aca48e7d|1-5      |
+|5     |3            |example5@example.invalid|e***@example.invalid|0de5eb3e9f46cddc4a63bb33c47dedf8271c6135fdc3170aa24b9ee9bb4c53fa|1-5      |
++------+-------------+------------------------+--------------------+----------------------------------------------------------------+---------+
+only showing top 5 rows
+

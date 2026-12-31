@@ -1,0 +1,140 @@
+namenode is stopped.
+datanode is stopped.
+secondarynamenode is stopped.
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+safemode: Call From d2ac4c5d9ec0/127.0.0.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+Safe mode is OFF
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 997984497664 (929.45 GB)
+DFS Remaining: 997984473088 (929.45 GB)
+DFS Used: 24576 (24 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: localhost
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 28124323840 (26.19 GB)
+DFS Remaining: 997984473088 (929.45 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.31%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Thu Dec 31 13:11:58 GMT 2026
+Last Block Report: Thu Dec 31 13:11:58 GMT 2026
+Num of Blocks: 0
+
+
+analyst
+d2ac4c5d9ec0
+openjdk version "11.0.33.1" 2026-11-17
+OpenJDK Runtime Environment (build 11.0.33.1+1-post-1ubuntu1-22.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 11.0.33.1+1-post-1ubuntu1-22.04.1-Ubuntu, mixed mode, sharing)
+Hadoop 3.4.1
+Source code repository https://github.com/apache/hadoop.git -r 4d7825309348956336b8f06a08322b78422849b1
+Compiled by mthakur on 2024-10-09T14:57Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum 7292fe9dba5e2e44e3a9f763fce3e680
+This command was run using /opt/hadoop/share/hadoop/common/hadoop-common-3.4.1.jar
+<configuration>
+ <property><name>fs.defaultFS</name><value>hdfs://127.0.0.1:9000</value></property>
+</configuration>
+<configuration>
+ <property><name>dfs.replication</name><value>1</value></property>
+ <property><name>dfs.namenode.name.dir</name><value>file:///home/analyst/name</value></property>
+ <property><name>dfs.datanode.data.dir</name><value>file:///home/analyst/data</value></property>
+ <property><name>dfs.namenode.http-address</name><value>127.0.0.1:9870</value></property>
+ <property><name>dfs.permissions.enabled</name><value>true</value></property>
+</configuration>
+org.apache.hadoop.hdfs.server.namenode.NameNode
+org.apache.hadoop.hdfs.server.datanode.DataNode
+org.apache.hadoop.hdfs.server.namenode.SecondaryNameNode
+Found 3 items
+-rw-r--r--   1 analyst supergroup    8766252 2026-12-31 13:12 /user/analyst/iowa/input/analysis.csv
+-rw-r--r--   1 analyst supergroup    5057146 2026-12-31 13:12 /user/analyst/iowa/input/orders.csv
+-rw-r--r--   1 analyst supergroup     488554 2026-12-31 13:12 /user/analyst/iowa/input/products.csv
+invoice_id,ordered_on,store_no,store_city,county_fips_code,county_name,category_name,vendor_name,item_no,im_desc,pack,bottle_volume_ml,state_bottle_cost,state_bottle_retail,sales_bottles,sales_dollars,month,line_id
+INV-33169400001,2021-01-04,2528,DES MOINES,19153,POLK,IMPORTED BRANDIES,REMY COINTREAU USA INC,49084,REMY MARTIN 1738 ACCORD ROYAL,12,375,,,24,497.52,2021-01,INV-33169400001-001
+INV-33169600150,2021-01-04,2528,DES MOINES,19153,POLK,100% AGAVE TEQUILA,JIM BEAM BRANDS,88540,HORNITOS LIME SHOT,12,750,,,12,243.0,2021-01,INV-33169600150-001
+cat: Unable to write to output stream.
+Round trip matches byte for byte
+8.4 M    8.4 M    /user/analyst/iowa/input/analysis.csv
+4.8 M    4.8 M    /user/analyst/iowa/input/orders.csv
+477.1 K  477.1 K  /user/analyst/iowa/input/products.csv
+Connecting to namenode via http://127.0.0.1:9870/fsck?ugi=analyst&path=%2Fuser%2Fanalyst%2Fiowa%2Finput
+FSCK started by analyst (auth:SIMPLE) from /127.0.0.1 for path /user/analyst/iowa/input at Thu Dec 31 13:12:58 GMT 2026
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			1
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	14311952 B
+ Total files:	3
+ Total blocks (validated):	3 (avg. block size 4770650 B)
+ Minimally replicated blocks:	3 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Thu Dec 31 13:12:58 GMT 2026 in 41 milliseconds
+
+
+The filesystem under path '/user/analyst/iowa/input' is HEALTHY
+drwx------   - analyst supergroup          0 2026-12-31 13:12 /user/analyst/iowa/private
+ls: Permission denied: user=guest, access=READ_EXECUTE, inode="/user/analyst/iowa/private":analyst:supergroup:drwx------
+Guest listing failed. Check for Permission denied above.

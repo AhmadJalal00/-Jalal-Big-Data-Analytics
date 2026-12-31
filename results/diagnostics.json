@@ -1,0 +1,27 @@
+{
+  "test_median_abs": 3.9850165122124164,
+  "largest_sse_share": 0.9630642586454812,
+  "largest_id": "INV-43470400126-001",
+  "forecast_mae_usd": 877725.7125000003,
+  "mapped": 29996,
+  "sim_labels": {
+    "positive": 12167,
+    "negative": 12028,
+    "neutral": 5805
+  },
+  "profile_missing": {
+    "line_id": 0,
+    "invoice_id": 0,
+    "store_city": 0,
+    "category_name": 0,
+    "county_fips_code": 4,
+    "simulated": 0,
+    "sim_rating": 0,
+    "sim_comment": 0,
+    "clean_comment": 0,
+    "sentiment": 0,
+    "category_mean": 0
+  },
+  "exact_duplicates": 0,
+  "repeated_phrases": 29990
+}

@@ -1,0 +1,2 @@
+8796710  8796710  /user/analyst/iowa/formats/csv
+1501621  1501621  /user/analyst/iowa/formats/parquet

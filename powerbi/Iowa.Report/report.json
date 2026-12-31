@@ -1,0 +1,731 @@
+{
+  "config": "{\"version\":\"5.37\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY21SU04\",\"version\":\"5.20\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useStylableVisualContainerHeader\":true,\"useNewFilterPaneExperience\":true},\"bookmarks\":[{\"displayName\":\"Reset Sample overview\",\"name\":\"Bookmark0ecc068ec403bc791ff5\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSection218951577337c79e4869\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset Catalog cost scenario\",\"name\":\"Bookmark977261e502ba3794f1a3\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSection495f00deda31f81313ce\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset All positive lines\",\"name\":\"Bookmark10dd057537122e15b478\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSection6be01c167b185dc17151\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset Products and locations\",\"name\":\"Bookmarkbdaa5a564117a1b75b52\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSectiond496ebc313d3553ca12a\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset Recorded costs from July 2025\",\"name\":\"Bookmark947e899bbc5d43925c73\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSectiond92348a110569b9a300e\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset Visual analysis\",\"name\":\"Bookmarkb1e0b5e70bfeaf714815\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSection67ea0dae5ce58bb83c1f\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset Forecast and margin\",\"name\":\"Bookmark98bc077f30b429e9f230\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSectiond042b8e6ca63c8364f18\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}},{\"displayName\":\"Reset County distribution\",\"name\":\"Bookmarke557b639bc8ca7bf4dbd\",\"options\":{\"suppressData\":false,\"suppressDisplay\":true},\"explorationState\":{\"version\":\"1.3\",\"activeSection\":\"ReportSection499374f87b7e030866dd\",\"sections\":{\"ReportSection218951577337c79e4869\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{\"34d4121a1f977625c0b5\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}},\"8da812221e8f429ea02c\":{\"singleVisual\":{\"filters\":{\"byName\":{},\"byExpr\":[]}}}}},\"ReportSection495f00deda31f81313ce\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection6be01c167b185dc17151\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond496ebc313d3553ca12a\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond92348a110569b9a300e\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection67ea0dae5ce58bb83c1f\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSectiond042b8e6ca63c8364f18\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}},\"ReportSection499374f87b7e030866dd\":{\"filters\":{\"byName\":{},\"byExpr\":[]},\"visualContainers\":{}}}}}]}",
+  "filters": "[]",
+  "layoutOptimization": 0,
+  "publicCustomVisuals": [],
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY21SU04",
+            "path": "BaseThemes/CY21SU04.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Sample overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "name": "ReportSection218951577337c79e4869",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"08b6847888dab348c584\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":40,\"width\":300,\"height\":92,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Order lines\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Order lines\"},\"Name\":\"Orders.Order lines\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Order lines'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 20.0,
+          "y": 40,
+          "z": 1000.0
+        },
+        {
+          "config": "{\"name\":\"1156f355054369d4e85d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":550,\"y\":415,\"width\":710,\"height\":280,\"z\":14000,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Top five sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Top five sales\"},\"Name\":\"Orders.Top five sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Five highest city sales totals'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]},\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Orders\"}},\"Property\":\"Maximum city color\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 280.0,
+          "width": 710.0,
+          "x": 550.0,
+          "y": 415.0,
+          "z": 14000.0
+        },
+        {
+          "config": "{\"name\":\"1c56a925902a23c7ec7d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":295,\"width\":520,\"height\":400,\"z\":13000,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottles in the sample'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 400.0,
+          "width": 520.0,
+          "x": 20.0,
+          "y": 295.0,
+          "z": 13000.0
+        },
+        {
+          "config": "{\"name\":\"2c8b47272c01d79f8352\",\"layouts\":[{\"id\":0,\"position\":{\"x\":550,\"y\":145,\"width\":710,\"height\":255,\"z\":12000,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"pieChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.Case status\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Order lines\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Case status\"},\"Name\":\"Orders.Case status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Order lines\"},\"Name\":\"Orders.Order lines\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Order lines by case size'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 255.0,
+          "width": 710.0,
+          "x": 550.0,
+          "y": 145.0,
+          "z": 12000.0
+        },
+        {
+          "config": "{\"name\":\"34d4121a1f977625c0b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":284,\"y\":145,\"width\":250,\"height\":132,\"z\":11000,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.store_city\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Filter by store city'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 132.0,
+          "width": 250.0,
+          "x": 284.0,
+          "y": 145.0,
+          "z": 11000.0
+        },
+        {
+          "config": "{\"name\":\"573e486d67718652f297\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":40,\"width\":300,\"height\":92,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Units'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 330.0,
+          "y": 40,
+          "z": 2000.0
+        },
+        {
+          "config": "{\"name\":\"8af0b0f5cb4ba8f7165f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":40,\"width\":300,\"height\":92,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sales'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 640.0,
+          "y": 40,
+          "z": 3000.0
+        },
+        {
+          "config": "{\"name\":\"8da812221e8f429ea02c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":145,\"width\":250,\"height\":132,\"z\":10000,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Filter by year'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 132.0,
+          "width": 250.0,
+          "x": 20.0,
+          "y": 145.0,
+          "z": 10000.0
+        },
+        {
+          "config": "{\"name\":\"d0c3c4c9af0f489dff1a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":950,\"y\":40,\"width\":300,\"height\":92,\"z\":4000,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Case share\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Case share\"},\"Name\":\"Orders.Case share\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Case share'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 950.0,
+          "y": 40,
+          "z": 4000.0
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"cadffd2c5802a68da53e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Sample overview\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"53c76cfa8434eb1928bb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark0ecc068ec403bc791ff5'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280.0
+    },
+    {
+      "config": "{}",
+      "displayName": "Catalog cost scenario",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "name": "ReportSection495f00deda31f81313ce",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"4bf1db4a817c47d55f53\",\"layouts\":[{\"id\":0,\"position\":{\"x\":433.3333333333333,\"y\":40,\"width\":403.3333333333333,\"height\":92,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Catalog cost\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Catalog cost\"},\"Name\":\"Orders.Catalog cost\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Catalog cost'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 403.33,
+          "x": 433.33,
+          "y": 40,
+          "z": 2000.0
+        },
+        {
+          "config": "{\"name\":\"6736f7ef5660f2da3b1f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":846.6666666666666,\"y\":40,\"width\":403.3333333333333,\"height\":92,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Scenario margin\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Scenario margin\"},\"Name\":\"Orders.Scenario margin\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Scenario margin'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 403.33,
+          "x": 846.67,
+          "y": 40,
+          "z": 3000.0
+        },
+        {
+          "config": "{\"name\":\"a4fde484e0d9b4727e51\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":428,\"width\":610,\"height\":267,\"z\":12000,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Scenario margin\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Scenario margin\"},\"Name\":\"Orders.Scenario margin\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Scenario margin by city'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 267.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 428.0,
+          "z": 12000.0
+        },
+        {
+          "config": "{\"name\":\"ca1fc1468bb01be2dddc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":145,\"width\":620,\"height\":550,\"z\":10000,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Scenario margin\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Scenario margin\"},\"Name\":\"Orders.Scenario margin\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margin at December 2026 catalog costs'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.0,
+          "width": 620.0,
+          "x": 20.0,
+          "y": 145.0,
+          "z": 10000.0
+        },
+        {
+          "config": "{\"name\":\"e4bfa4b8655f7cfc40ef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":145,\"width\":610,\"height\":260,\"z\":11000,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Catalog cost\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Catalog cost\"},\"Name\":\"Orders.Catalog cost\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Reference expense by order year'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 145.0,
+          "z": 11000.0
+        },
+        {
+          "config": "{\"name\":\"f8d817af3adfd7b3dcf9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":40,\"width\":403.3333333333333,\"height\":92,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sales'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 403.33,
+          "x": 20.0,
+          "y": 40,
+          "z": 1000.0
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"981e9a8c1de3569c5bf0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Catalog cost scenario\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"ab950a93b8bf142fa0ae\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark977261e502ba3794f1a3'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280.0
+    },
+    {
+      "config": "{}",
+      "displayName": "All positive lines",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "name": "ReportSection6be01c167b185dc17151",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"45d49686c82baa2a6163\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":40,\"width\":300,\"height\":92,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Monthly.Full lines\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Full lines\"},\"Name\":\"Monthly.Full lines\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Full lines'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 330.0,
+          "y": 40,
+          "z": 2000.0
+        },
+        {
+          "config": "{\"name\":\"6141c6e7fdd2333c461e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":40,\"width\":300,\"height\":92,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Monthly.Full units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Full units\"},\"Name\":\"Monthly.Full units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Full units'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 640.0,
+          "y": 40,
+          "z": 3000.0
+        },
+        {
+          "config": "{\"name\":\"7c70f42b0a49a4e91419\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":144,\"width\":1240,\"height\":270,\"z\":10000,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Monthly.month\",\"active\":true}],\"Y\":[{\"queryRef\":\"Monthly.Full sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"month\"},\"Name\":\"Monthly.month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Full sales\"},\"Name\":\"Monthly.Full sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly sales in USD'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.0,
+          "width": 1240.0,
+          "x": 20.0,
+          "y": 144.0,
+          "z": 10000.0
+        },
+        {
+          "config": "{\"name\":\"ce644a8e3c2c7b96a4e6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":430,\"width\":610,\"height\":265,\"z\":12000,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Monthly.month\",\"active\":true}],\"Y\":[{\"queryRef\":\"Monthly.Per line\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"month\"},\"Name\":\"Monthly.month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Per line\"},\"Name\":\"Monthly.Per line\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottles per positive line'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 265.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 430.0,
+          "z": 12000.0
+        },
+        {
+          "config": "{\"name\":\"dcc0c79b15d09467b257\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":40,\"width\":300,\"height\":92,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Monthly.Full sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Full sales\"},\"Name\":\"Monthly.Full sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Full sales'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 20.0,
+          "y": 40,
+          "z": 1000.0
+        },
+        {
+          "config": "{\"name\":\"e09447a11308f86dd503\",\"layouts\":[{\"id\":0,\"position\":{\"x\":950,\"y\":40,\"width\":300,\"height\":92,\"z\":4000,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Monthly.Per line\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Per line\"},\"Name\":\"Monthly.Per line\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Per line'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 950.0,
+          "y": 40,
+          "z": 4000.0
+        },
+        {
+          "config": "{\"name\":\"feeba003e83d2c036e5e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":430,\"width\":610,\"height\":265,\"z\":11000,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Monthly.month\",\"active\":true}],\"Y\":[{\"queryRef\":\"Monthly.Full units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Monthly\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"month\"},\"Name\":\"Monthly.month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Full units\"},\"Name\":\"Monthly.Full units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottles by month'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 265.0,
+          "width": 610.0,
+          "x": 20.0,
+          "y": 430.0,
+          "z": 11000.0
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"b0544b1d884c59e2a322\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  All positive lines\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"92f246a0e496d032c099\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark10dd057537122e15b478'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280.0
+    },
+    {
+      "config": "{}",
+      "displayName": "Products and locations",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "name": "ReportSectiond496ebc313d3553ca12a",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"191c3edb1b43de5301ee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":40,\"width\":300,\"height\":92,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Units'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 640.0,
+          "y": 40,
+          "z": 3000.0
+        },
+        {
+          "config": "{\"name\":\"2fa90728f3042bfd5530\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":425,\"width\":610,\"height\":270,\"z\":12000,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"treemap\",\"projections\":{\"Group\":[{\"queryRef\":\"Orders.category_name\",\"active\":true}],\"Values\":[{\"queryRef\":\"Orders.Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"category_name\"},\"Name\":\"Orders.category_name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottles by category'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.0,
+          "width": 610.0,
+          "x": 20.0,
+          "y": 425.0,
+          "z": 12000.0
+        },
+        {
+          "config": "{\"name\":\"3a6e5a38b6e194ad85e7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":145,\"width\":610,\"height\":265,\"z\":10000,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.store_city\",\"active\":true},{\"queryRef\":\"Orders.Order lines\"},{\"queryRef\":\"Orders.Sales\"},{\"queryRef\":\"Orders.Case share\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Order lines\"},\"Name\":\"Orders.Order lines\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Case share\"},\"Name\":\"Orders.Case share\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'City detail'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 265.0,
+          "width": 610.0,
+          "x": 20.0,
+          "y": 145.0,
+          "z": 10000.0
+        },
+        {
+          "config": "{\"name\":\"675ac65c94a00f6e6e46\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":145,\"width\":610,\"height\":265,\"z\":11000,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.im_desc\",\"active\":true},{\"queryRef\":\"Orders.Units\"},{\"queryRef\":\"Orders.Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"im_desc\"},\"Name\":\"Orders.im_desc\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Item detail'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 265.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 145.0,
+          "z": 11000.0
+        },
+        {
+          "config": "{\"name\":\"8a93717fc14c1f80f241\",\"layouts\":[{\"id\":0,\"position\":{\"x\":950,\"y\":40,\"width\":300,\"height\":92,\"z\":4000,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Bottles per line\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Bottles per line\"},\"Name\":\"Orders.Bottles per line\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottles per line'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 950.0,
+          "y": 40,
+          "z": 4000.0
+        },
+        {
+          "config": "{\"name\":\"be5019189fa1bbb1775a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":425,\"width\":610,\"height\":270,\"z\":13000,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Bottom five sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Bottom five sales\"},\"Name\":\"Orders.Bottom five sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Five lowest city sales totals'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 270.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 425.0,
+          "z": 13000.0
+        },
+        {
+          "config": "{\"name\":\"c0430554e0e0d5ed2fcb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":40,\"width\":300,\"height\":92,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Products\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Products\"},\"Name\":\"Orders.Products\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Products'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 20.0,
+          "y": 40,
+          "z": 1000.0
+        },
+        {
+          "config": "{\"name\":\"f1f38ebec105ad0740ad\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":40,\"width\":300,\"height\":92,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Stores\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Stores\"},\"Name\":\"Orders.Stores\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Stores'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 330.0,
+          "y": 40,
+          "z": 2000.0
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"b439058938ad734014d8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Products and locations\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"21232cc93e3087c5cd0e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmarkbdaa5a564117a1b75b52'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280.0
+    },
+    {
+      "config": "{}",
+      "displayName": "Recorded costs from July 2025",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "name": "ReportSectiond92348a110569b9a300e",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"47d7d4b54346bdd0df63\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":145,\"width\":610,\"height\":260,\"z\":11000,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.month\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"month\"},\"Name\":\"Orders.month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Profit\"},\"Name\":\"Orders.Profit\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Recorded gross margin'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 145.0,
+          "z": 11000.0
+        },
+        {
+          "config": "{\"name\":\"557994611a52c23f5ee7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":330,\"y\":40,\"width\":300,\"height\":92,\"z\":2000,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Revenue\"},\"Name\":\"Orders.Revenue\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Revenue'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 330.0,
+          "y": 40,
+          "z": 2000.0
+        },
+        {
+          "config": "{\"name\":\"6cff362bbcc8019f6be1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":40,\"width\":300,\"height\":92,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Cost coverage\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Cost coverage\"},\"Name\":\"Orders.Cost coverage\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cost coverage'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 20.0,
+          "y": 40,
+          "z": 1000.0
+        },
+        {
+          "config": "{\"name\":\"71150b6c122e7237080e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":40,\"width\":300,\"height\":92,\"z\":3000,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Expenses\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Expenses\"},\"Name\":\"Orders.Expenses\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Expenses'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 640.0,
+          "y": 40,
+          "z": 3000.0
+        },
+        {
+          "config": "{\"name\":\"75b91c0248ad77fc68bd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":950,\"y\":40,\"width\":300,\"height\":92,\"z\":4000,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Orders.Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Profit\"},\"Name\":\"Orders.Profit\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Profit'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92,
+          "width": 300.0,
+          "x": 950.0,
+          "y": 40,
+          "z": 4000.0
+        },
+        {
+          "config": "{\"name\":\"861741699d77a3d998e0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":428,\"width\":610,\"height\":267,\"z\":12000,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.month\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Expenses\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"month\"},\"Name\":\"Orders.month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Expenses\"},\"Name\":\"Orders.Expenses\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Recorded bottle cost'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 267.0,
+          "width": 610.0,
+          "x": 650.0,
+          "y": 428.0,
+          "z": 12000.0
+        },
+        {
+          "config": "{\"name\":\"e489b0af74208a39090a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":145,\"width\":610,\"height\":550,\"z\":10000,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\",\"active\":true}],\"Y\":[{\"queryRef\":\"Orders.Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"o\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"o\"}},\"Property\":\"Profit\"},\"Name\":\"Orders.Profit\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margin by city on costed lines'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'left'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 550.0,
+          "width": 610.0,
+          "x": 20.0,
+          "y": 145.0,
+          "z": 10000.0
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"7cb6b8a7fc14d1d2748d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Recorded costs from July 2025\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"f8a4668314356f14d101\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark947e899bbc5d43925c73'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "width": 1280.0
+    },
+    {
+      "name": "ReportSection67ea0dae5ce58bb83c1f",
+      "displayName": "Visual analysis",
+      "ordinal": 5,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 60,
+          "width": 610,
+          "height": 300,
+          "z": 1000,
+          "config": "{\"name\":\"8bafff7021c7451fc251\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":60,\"width\":610,\"height\":300,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\"}],\"X\":[{\"queryRef\":\"Orders.Average quantity\"}],\"Y\":[{\"queryRef\":\"Orders.Average line dollars\"}],\"Size\":[{\"queryRef\":\"Orders.Order lines\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Average quantity\"},\"Name\":\"Orders.Average quantity\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Average line dollars\"},\"Name\":\"Orders.Average line dollars\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Order lines\"},\"Name\":\"Orders.Order lines\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'City averages in the 30,000-line sample'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 60,
+          "width": 610,
+          "height": 300,
+          "z": 1000,
+          "config": "{\"name\":\"18b38b3618ec12759902\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":60,\"width\":610,\"height\":300,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Orders.store_city\"}],\"Columns\":[{\"queryRef\":\"Orders.year\"}],\"Values\":[{\"queryRef\":\"Orders.Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'City and year sales matrix'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]},\"objects\":{\"values\":[{\"properties\":{\"backColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#DAEEEA'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 385,
+          "width": 610,
+          "height": 270,
+          "z": 1000,
+          "config": "{\"name\":\"4df5dec9aa0fe78b8555\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":385,\"width\":610,\"height\":270,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"funnel\",\"projections\":{\"Category\":[{\"queryRef\":\"OrderStages.Stage\"}],\"Y\":[{\"queryRef\":\"OrderStages.Stage count\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"OrderStages\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Stage\"},\"Name\":\"OrderStages.Stage\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Stage count\"},\"Name\":\"OrderStages.Stage count\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Nested order-size groups'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 385,
+          "width": 610,
+          "height": 270,
+          "z": 1000,
+          "config": "{\"name\":\"604dfa6fde3619608904\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":385,\"width\":610,\"height\":270,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"gauge\",\"projections\":{\"Y\":[{\"queryRef\":\"Orders.Case share\"}],\"TargetValue\":[{\"queryRef\":\"Orders.Case benchmark\"}],\"MaxValue\":[{\"queryRef\":\"Orders.Gauge max\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Case share\"},\"Name\":\"Orders.Case share\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Case benchmark\"},\"Name\":\"Orders.Case benchmark\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Gauge max\"},\"Name\":\"Orders.Gauge max\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Case share against an illustrative 75% benchmark'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"586d47ce825cb0e676f1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Visual analysis\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"dbb59e509af5a30a55ab\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmarkb1e0b5e70bfeaf714815'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "name": "ReportSectiond042b8e6ca63c8364f18",
+      "displayName": "Forecast and margin",
+      "ordinal": 6,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 60,
+          "width": 1240,
+          "height": 300,
+          "z": 1000,
+          "config": "{\"name\":\"8418013c3d52ab2f5633\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":60,\"width\":1240,\"height\":300,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Forecast.Date\"}],\"Y\":[{\"queryRef\":\"Forecast.Actual USD\"},{\"queryRef\":\"Forecast.Forecast USD\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Forecast\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Date\"},\"Name\":\"Forecast.Date\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Actual USD\"},\"Name\":\"Forecast.Actual USD\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Forecast USD\"},\"Name\":\"Forecast.Forecast USD\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly gross sales and seasonal naive forecast'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 390,
+          "width": 610,
+          "height": 270,
+          "z": 1000,
+          "config": "{\"name\":\"44a0429ac92b843b09b2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":390,\"width\":610,\"height\":270,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"waterfallChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.store_city\"}],\"Y\":[{\"queryRef\":\"Orders.Profit\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"store_city\"},\"Name\":\"Orders.store_city\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Profit\"},\"Name\":\"Orders.Profit\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Recorded gross margin by city'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 390,
+          "width": 610,
+          "height": 270,
+          "z": 1000,
+          "config": "{\"name\":\"81d31c982f4e9e28bffa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650,\"y\":390,\"width\":610,\"height\":270,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.year\"}],\"Series\":[{\"queryRef\":\"Orders.Case status\"}],\"Y\":[{\"queryRef\":\"Orders.Sales\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"year\"},\"Name\":\"Orders.year\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Case status\"},\"Name\":\"Orders.Case status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Sales\"},\"Name\":\"Orders.Sales\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sample dollars by year and case status'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 0,
+          "width": 1240,
+          "height": 36,
+          "z": 1000,
+          "config": "{\"name\":\"72cf47156b9f1be9f057\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":0,\"width\":1240,\"height\":36,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Jalal  |  Iowa store replenishment  |  Forecast and margin\",\"textStyle\":{\"fontSize\":\"14pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 680,
+          "width": 1130,
+          "height": 35,
+          "z": 9000,
+          "filters": "[]",
+          "config": "{\"name\":\"063d72729bc9c2e2308e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":680,\"width\":1130,\"height\":35,\"z\":9000,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true}}"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark98bc077f30b429e9f230'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "name": "ReportSection499374f87b7e030866dd",
+      "displayName": "County distribution",
+      "ordinal": 7,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 60,
+          "width": 1240,
+          "height": 560,
+          "z": 1000,
+          "config": "{\"name\":\"12440afa01101b00e832\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":60,\"width\":1240,\"height\":560,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"map\",\"projections\":{\"Category\":[{\"queryRef\":\"Orders.County location\"}],\"Size\":[{\"queryRef\":\"Orders.Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"Orders\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"County location\"},\"Name\":\"Orders.County location\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Units\"},\"Name\":\"Orders.Units\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Sample bottles by Iowa county'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 625,
+          "width": 1240,
+          "height": 48,
+          "z": 1000,
+          "config": "{\"name\":\"7ed83e18b845b54ebf65\",\"layouts\":[{\"id\":0,\"position\":{\"x\":20,\"y\":625,\"width\":1240,\"height\":48,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"County totals use the 30,000-line sample. Four rows lack county codes. Map rendering requires the map service.\",\"textStyle\":{\"fontSize\":\"12pt\",\"fontFamily\":\"Segoe UI\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1150,
+          "y": 680,
+          "width": 110,
+          "height": 35,
+          "z": 1000,
+          "config": "{\"name\":\"7179ea0035fca783ec62\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1150,\"y\":680,\"width\":110,\"height\":35,\"z\":1000,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"drillFilterOtherVisuals\":true,\"objects\":{\"text\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clear filters'\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}}],\"action\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmark'\"}}},\"bookmark\":{\"expr\":{\"Literal\":{\"Value\":\"'Bookmarke557b639bc8ca7bf4dbd'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

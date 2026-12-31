@@ -1,0 +1,1 @@
+These PNG files are unedited captures of the local HTML dashboard rendered in a browser. They are generated browser views, not full-desktop personal proof. Captions appear in documents/Jalal - dashboard screenshots.pdf.

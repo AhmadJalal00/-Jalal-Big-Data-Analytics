@@ -1,0 +1,39 @@
+Order lines = COUNTROWS(Orders)
+
+Stores = DISTINCTCOUNT(Orders[store_no])
+
+Products = DISTINCTCOUNT(Orders[item_no])
+
+Units = SUM(Orders[sales_bottles])
+
+Sales = SUM(Orders[sales_dollars])
+
+Revenue = CALCULATE([Sales], FILTER(Orders, NOT ISBLANK(Orders[actual_cost])))
+
+Expenses = SUM(Orders[actual_cost])
+
+Profit = [Revenue] - [Expenses]
+
+Catalog cost = SUM(Orders[reference_cost])
+
+Scenario margin = [Sales] - [Catalog cost]
+
+Case share = AVERAGE(Orders[case_order])
+
+Bottles per line = DIVIDE([Units],[Order lines])
+
+Cost coverage = DIVIDE(COUNT(Orders[actual_cost]),[Order lines])
+
+Top five sales = IF(RANKX(ALLSELECTED(Orders[store_city]), [Sales], , DESC, Dense) <= 5, [Sales])
+
+Bottom five sales = IF(RANKX(ALLSELECTED(Orders[store_city]), [Sales], , ASC, Dense) <= 5, [Sales])
+
+Full sales = DIVIDE(SUM(Monthly[sales_cents]),100)
+
+Full lines = SUM(Monthly[positive_lines])
+
+Full units = SUM(Monthly[bottles])
+
+Per line = DIVIDE([Full units],[Full lines])
+
+Calendar = CALENDAR(DATE(2021,1,1), DATE(2025,12,31))
